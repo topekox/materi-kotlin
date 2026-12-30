@@ -93,6 +93,59 @@ nav:
       - Collection: kotlin-dasar/43-collection.md
       - Exception: kotlin-dasar/44-exception.md
       - Latihan: kotlin-dasar/45-latihan.md
+  - Kotlin OOP:
+      - kotlin-oop/index.md
+      - "Apa itu OOP?": kotlin-oop/01-apa-itu-oop.md
+      - Class: kotlin-oop/02-class.md
+      - Object: kotlin-oop/03-object.md
+      - Properties: kotlin-oop/04-properties.md
+      - Constructor: kotlin-oop/05-constructor.md
+      - Initializer Block: kotlin-oop/06-initializer-block.md
+      - Secondary Constructor: kotlin-oop/07-secondary-constructor.md
+      - Properties di Constructor: kotlin-oop/08-properties-di-constructor.md
+      - Function di Class: kotlin-oop/09-function.md
+      - Function Overloading: kotlin-oop/10-function-overloading.md
+      - this Keyword: kotlin-oop/11-this-keyword.md
+      - Inheritance: kotlin-oop/12-inheritance.md
+      - Function Overriding: kotlin-oop/13-function-overriding.md
+      - Properties Overriding: kotlin-oop/14-properties-overriding.md
+      - super Keyword: kotlin-oop/15-super-keyword.md
+      - super Constructor: kotlin-oop/16-super-constructor.md
+      - Any Class: kotlin-oop/17-any-class.md
+      - "Type Check & Casts": kotlin-oop/18-type-check-casts.md
+      - toString() Function: kotlin-oop/19-tostring.md
+      - equals() Function: kotlin-oop/20-equals.md
+      - hashCode() Function: kotlin-oop/21-hashcode.md
+      - Abstract Class: kotlin-oop/22-abstract-class.md
+      - "Abstract Properties & Function": kotlin-oop/23-abstract-member.md
+      - Getter dan Setter: kotlin-oop/24-getter-setter.md
+      - Late-Initialized Properties: kotlin-oop/25-lateinit.md
+      - Interface: kotlin-oop/26-interface.md
+      - Visibility Modifier: kotlin-oop/27-visibility-modifier.md
+      - Extension Function: kotlin-oop/28-extension-function.md
+      - Extension Properties: kotlin-oop/29-extension-properties.md
+      - Data Class: kotlin-oop/30-data-class.md
+      - Sealed Class: kotlin-oop/31-sealed-class.md
+      - Inner Class: kotlin-oop/32-inner-class.md
+      - Anonymous Class: kotlin-oop/33-anonymous-class.md
+      - Enum Class: kotlin-oop/34-enum-class.md
+      - Singleton Object: kotlin-oop/35-singleton-object.md
+      - Companion Object: kotlin-oop/36-companion-object.md
+      - Type Alias: kotlin-oop/37-type-alias.md
+      - Inline Class: kotlin-oop/38-inline-class.md
+      - Delegation: kotlin-oop/39-delegation.md
+      - Lazy Properties: kotlin-oop/40-lazy-properties.md
+      - Observable Properties: kotlin-oop/41-observable-properties.md
+      - Destructuring Declaration: kotlin-oop/42-destructuring.md
+      - Operator Overloading: kotlin-oop/43-operator-overloading.md
+      - Null Safety pada Object: kotlin-oop/44-null-safety.md
+      - Exception dalam OOP: kotlin-oop/45-exception.md
+      - Annotation: kotlin-oop/46-annotation.md
+      - Annotation Target: kotlin-oop/47-annotation-target.md
+      - Reflection: kotlin-oop/48-reflection.md
+      - Scope Function: kotlin-oop/49-scope-function.md
+      - Polymorphism: kotlin-oop/50-polymorphism.md
+      - Latihan: kotlin-oop/51-latihan.md
 
 # --- Plugins ----------------------------------------------------------------
 plugins:

@@ -13,7 +13,7 @@ Di tutorial ini kita akan menggunakan [IntelliJ IDEA](https://www.jetbrains.com/
 
 ### 2. Membuat file Kotlin
 
-Di file inilah kita akan menulis kode Kotlin. Kenapa bukan class? Karena class nanti akan dipelajari pada materi Kotlin Object Oriented Programming.
+Di file inilah kita akan menulis kode Kotlin. Kenapa bukan class? Karena class nanti akan dipelajari pada bab [Kotlin OOP](../kotlin-oop/index.md).
 
 ![Membuat file Kotlin di IntelliJ IDEA](../assets/images/kotlin/file-kotlin.png)
 
