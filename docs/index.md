@@ -1,0 +1,28 @@
+# Materi Kotlin
+
+Materi belajar pemrograman **Kotlin** dalam bahasa Indonesia.
+
+<div class="grid cards" markdown>
+
+- :material-rocket-launch: **[Persiapan](persiapan/index.md)**
+
+    Memasang Kotlin dan menjalankan program pertama.
+
+- :material-school: **[Kotlin Dasar](kotlin-dasar/index.md)**
+
+    Tipe data, operator, statement kontrol, function, collection, dan latihan dalam 45 sub bab.
+
+</div>
+
+## Apa itu Kotlin?
+
+Kotlin adalah bahasa pemrograman bertipe statis yang dikembangkan oleh JetBrains.
+Kotlin dapat berjalan di JVM dan bekerja sama dengan kode Java. Kotlin banyak
+dipakai untuk aplikasi Android dan juga untuk aplikasi server.
+
+## Cara belajar
+
+1. Siapkan JDK dan Kotlin lewat halaman [Persiapan](persiapan/index.md).
+2. Ikuti sub bab [Kotlin Dasar](kotlin-dasar/index.md) sesuai urutan.
+3. Ketik sendiri kodenya, lalu jalankan.
+4. Cocokkan hasilnya dengan keluaran yang diharapkan.

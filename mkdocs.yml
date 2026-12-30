@@ -1,0 +1,157 @@
+# --- Site identity ---------------------------------------------------------
+site_name: Materi Kotlin
+site_description: Materi belajar pemrograman Kotlin dalam bahasa Indonesia.
+site_url: https://topekox.my.id/materi-kotlin/
+# repo_url is intentionally unset: it would show the GitHub link in the navbar.
+
+# --- Theme (shared) --------------------------------------------------------
+theme:
+  name: material
+  language: id
+  font: false # system fonts; no Google Fonts request
+  features:
+    - navigation.indexes
+    - navigation.path # breadcrumbs
+    - navigation.footer # previous / next links
+    - navigation.top
+    - navigation.tracking
+    - toc.follow
+    - search.highlight
+    - search.suggest
+    - content.code.copy
+    - content.code.annotate
+    - content.tabs.link
+  # Native three-state switcher: System -> Light -> Dark.
+  palette:
+    - media: "(prefers-color-scheme)"
+      toggle:
+        icon: material/brightness-auto
+        name: "Tema: sistem (klik untuk terang)"
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-7
+        name: "Tema: terang (klik untuk gelap)"
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-4
+        name: "Tema: gelap (klik untuk sistem)"
+
+# --- Navigation -------------------------------------------------------------
+nav:
+  - Beranda: index.md
+  - Persiapan: persiapan/index.md
+  - Kotlin Dasar:
+      - kotlin-dasar/index.md
+      - Pengenalan Kotlin: kotlin-dasar/01-pengenalan-kotlin.md
+      - Program Pertama: kotlin-dasar/02-program-pertama.md
+      - Tipe Data Number: kotlin-dasar/03-tipe-data-number.md
+      - Tipe Data Char: kotlin-dasar/04-tipe-data-char.md
+      - Tipe Data Boolean: kotlin-dasar/05-tipe-data-boolean.md
+      - Tipe Data String: kotlin-dasar/06-tipe-data-string.md
+      - Variable: kotlin-dasar/07-variable.md
+      - Array: kotlin-dasar/08-array.md
+      - Tipe Data Range: kotlin-dasar/09-tipe-data-range.md
+      - Operasi Aritmatika: kotlin-dasar/10-operasi-aritmatika.md
+      - Operasi Perbandingan: kotlin-dasar/11-operasi-perbandingan.md
+      - Operasi Logika: kotlin-dasar/12-operasi-logika.md
+      - If Expression: kotlin-dasar/13-if.md
+      - When Expression: kotlin-dasar/14-when.md
+      - For Loops: kotlin-dasar/15-for-loops.md
+      - While Loops: kotlin-dasar/16-while-loops.md
+      - Do While Loops: kotlin-dasar/17-do-while-loops.md
+      - Break & Continue: kotlin-dasar/18-break-continue.md
+      - Function: kotlin-dasar/19-function.md
+      - Function Parameter: kotlin-dasar/20-function-parameter.md
+      - Function Default Value Parameter: kotlin-dasar/21-function-default-parameter.md
+      - Function Named Argument: kotlin-dasar/22-function-named-argument.md
+      - Unit Return Function: kotlin-dasar/23-unit-return-function.md
+      - Function Return Type: kotlin-dasar/24-function-return-type.md
+      - Function Single Expression: kotlin-dasar/25-function-single-expression.md
+      - Function Varargs Parameter: kotlin-dasar/26-function-varargs-parameter.md
+      - Extension Function: kotlin-dasar/27-extension-function.md
+      - Function Infix Notation: kotlin-dasar/28-infix-notation.md
+      - Function Scope: kotlin-dasar/29-function-scope.md
+      - Return If & When: kotlin-dasar/30-return-if-when.md
+      - Recursive Function: kotlin-dasar/31-recursive-function.md
+      - Tail Recursive Function: kotlin-dasar/32-tail-recursive-function.md
+      - Lambda Expression: kotlin-dasar/33-lambda-expression.md
+      - Higher-Order Functions: kotlin-dasar/34-higher-order-functions.md
+      - Anonymous Functions: kotlin-dasar/35-anonymous-functions.md
+      - Closure: kotlin-dasar/36-closure.md
+      - Inline Function: kotlin-dasar/37-inline-function.md
+      - Label: kotlin-dasar/38-label.md
+      - Package & Import: kotlin-dasar/39-package-import.md
+      - Main Parameter: kotlin-dasar/40-main-parameter.md
+      - Input dari Keyboard: kotlin-dasar/41-input-keyboard.md
+      - Null Safety: kotlin-dasar/42-null-safety.md
+      - Collection: kotlin-dasar/43-collection.md
+      - Exception: kotlin-dasar/44-exception.md
+      - Latihan: kotlin-dasar/45-latihan.md
+
+# --- Plugins ----------------------------------------------------------------
+plugins:
+  - search
+
+# --- Markdown extensions (shared) ------------------------------------------
+markdown_extensions:
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.arithmatex:
+      generic: true
+  - pymdownx.betterem
+  - pymdownx.details
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.keys
+  - pymdownx.mark
+  - pymdownx.snippets:
+      base_path: [examples]
+      check_paths: true
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+
+# --- Custom assets (shared) -------------------------------------------------
+extra_css:
+  - stylesheets/extra.css
+extra_javascript:
+  # Vendored, pinned Mermaid 11.17.2 (docs/assets/vendor/mermaid/VERSION.txt).
+  # Stay on 11.x: Material's diagram theme targets it; 13 is unreadable in dark mode.
+  # Material uses this global instead of fetching Mermaid from unpkg.
+  # Keep it BEFORE the MathJax CDN script so a slow CDN cannot delay diagrams.
+  - assets/vendor/mermaid/mermaid.min.js
+  - javascripts/mermaid-config.js
+  - javascripts/mathjax.js
+  # Pinned MathJax; requires network access (CDN). See README for vendoring.
+  - https://cdn.jsdelivr.net/npm/mathjax@4.1.3/tex-mml-chtml.js
+
+# --- Validation: broken links/anchors fail `mkdocs build --strict` ----------
+validation:
+  omitted_files: warn
+  absolute_links: warn
+  unrecognized_links: warn
+  anchors: warn
