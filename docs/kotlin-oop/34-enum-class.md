@@ -57,6 +57,38 @@ MILD: 1 cabai. Aman untuk rapat
 INSANE: 25 cabai. Siapkan toilet
 ```
 
+## Abstract Function di Enum
+
+Jika setiap pilihan memiliki perilaku yang berbeda, buat function `abstract` di enum. Setiap entri wajib melakukan override di dalam `{ }`:
+
+```kotlin
+enum class SpicyLevel(val chili: Int) {
+    MILD(1) {
+        override fun react(): String = "Masih bisa senyum"
+    },
+    INSANE(25) {
+        override fun react(): String = "Minum air satu galon"
+    };
+
+    abstract fun react(): String
+}
+
+fun main() {
+    SpicyLevel.entries.forEach {
+        println("${it.name} (${it.chili} cabai): ${it.react()}")
+    }
+}
+```
+
+Output:
+
+```text
+MILD (1 cabai): Masih bisa senyum
+INSANE (25 cabai): Minum air satu galon
+```
+
+Jika ada entri yang tidak melakukan override, compiler menolaknya. Jadi, pilihan baru tidak bisa ditambahkan tanpa menentukan perilakunya.
+
 ## Mengambil Semua Data dan Konversi dari String
 
 ```kotlin

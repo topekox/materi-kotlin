@@ -71,24 +71,25 @@ Bab ini membahas **Object Oriented Programming** di Kotlin: cara membuat class d
 ### Delegation
 
 39. [Delegation](39-delegation.md)
-40. [Lazy Properties](40-lazy-properties.md)
-41. [Observable Properties](41-observable-properties.md)
+40. [Composition vs Inheritance](39a-composition-vs-inheritance.md)
+41. [Lazy Properties](40-lazy-properties.md)
+42. [Observable Properties](41-observable-properties.md)
 
 ### Fitur lanjutan
 
-42. [Destructuring Declaration](42-destructuring.md)
-43. [Operator Overloading](43-operator-overloading.md)
-44. [Null Safety pada Object](44-null-safety.md)
-45. [Exception dalam OOP](45-exception.md)
-46. [Annotation](46-annotation.md)
-47. [Annotation Target](47-annotation-target.md)
-48. [Reflection](48-reflection.md)
-49. [Scope Function](49-scope-function.md)
+43. [Destructuring Declaration](42-destructuring.md)
+44. [Operator Overloading](43-operator-overloading.md)
+45. [Null Safety pada Object](44-null-safety.md)
+46. [Exception dalam OOP](45-exception.md)
+47. [Annotation](46-annotation.md)
+48. [Annotation Target](47-annotation-target.md)
+49. [Reflection](48-reflection.md)
+50. [Scope Function](49-scope-function.md)
 
 ### Penutup
 
-50. [Polymorphism](50-polymorphism.md)
-51. [Latihan](51-latihan.md)
+51. [Polymorphism](50-polymorphism.md)
+52. [Latihan](51-latihan.md)
 
 ## Referensi
 

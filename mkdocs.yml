@@ -134,6 +134,7 @@ nav:
       - Type Alias: kotlin-oop/37-type-alias.md
       - Inline Class: kotlin-oop/38-inline-class.md
       - Delegation: kotlin-oop/39-delegation.md
+      - Composition vs Inheritance: kotlin-oop/39a-composition-vs-inheritance.md
       - Lazy Properties: kotlin-oop/40-lazy-properties.md
       - Observable Properties: kotlin-oop/41-observable-properties.md
       - Destructuring Declaration: kotlin-oop/42-destructuring.md
