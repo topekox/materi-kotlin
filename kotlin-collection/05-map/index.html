@@ -4225,6 +4225,28 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#membaca-isi-map" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Membaca Isi Map
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#menambah-banyak-data-sekaligus" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Menambah Banyak Data Sekaligus
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -5314,6 +5336,28 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#membaca-isi-map" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Membaca Isi Map
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#menambah-banyak-data-sekaligus" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Menambah Banyak Data Sekaligus
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -5423,6 +5467,46 @@
 <div class="language-text highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>{Bejo=7000, Tumini=12000}
 </span><span id="__span-3-2"><a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a>0
 </span><span id="__span-3-3"><a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a>{Bejo=7000}
+</span></code></pre></div>
+<h2 id="membaca-isi-map">Membaca Isi Map<a class="headerlink" href="#membaca-isi-map" title="Permanent link">&para;</a></h2>
+<div class="language-kotlin highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="kd">fun</span><span class="w"> </span><span class="nf">main</span><span class="p">()</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-4-2"><a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a><span class="w">    </span><span class="kd">val</span><span class="w"> </span><span class="nv">goats</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">mapOf</span><span class="p">(</span><span class="s">"Paijo"</span><span class="w"> </span><span class="n">to</span><span class="w"> </span><span class="m">2</span><span class="p">,</span><span class="w"> </span><span class="s">"Bejo"</span><span class="w"> </span><span class="n">to</span><span class="w"> </span><span class="m">5</span><span class="p">)</span>
+</span><span id="__span-4-3"><a id="__codelineno-4-3" name="__codelineno-4-3" href="#__codelineno-4-3"></a>
+</span><span id="__span-4-4"><a id="__codelineno-4-4" name="__codelineno-4-4" href="#__codelineno-4-4"></a><span class="w">    </span><span class="n">println</span><span class="p">(</span><span class="n">goats</span><span class="p">.</span><span class="na">keys</span><span class="p">)</span>
+</span><span id="__span-4-5"><a id="__codelineno-4-5" name="__codelineno-4-5" href="#__codelineno-4-5"></a><span class="w">    </span><span class="n">println</span><span class="p">(</span><span class="n">goats</span><span class="p">.</span><span class="na">values</span><span class="p">)</span>
+</span><span id="__span-4-6"><a id="__codelineno-4-6" name="__codelineno-4-6" href="#__codelineno-4-6"></a><span class="w">    </span><span class="n">println</span><span class="p">(</span><span class="n">goats</span><span class="p">.</span><span class="na">entries</span><span class="p">)</span>
+</span><span id="__span-4-7"><a id="__codelineno-4-7" name="__codelineno-4-7" href="#__codelineno-4-7"></a><span class="w">    </span><span class="n">println</span><span class="p">(</span><span class="n">goats</span><span class="p">.</span><span class="na">containsKey</span><span class="p">(</span><span class="s">"Paijo"</span><span class="p">))</span>
+</span><span id="__span-4-8"><a id="__codelineno-4-8" name="__codelineno-4-8" href="#__codelineno-4-8"></a><span class="w">    </span><span class="n">println</span><span class="p">(</span><span class="n">goats</span><span class="p">.</span><span class="na">containsValue</span><span class="p">(</span><span class="m">10</span><span class="p">))</span>
+</span><span id="__span-4-9"><a id="__codelineno-4-9" name="__codelineno-4-9" href="#__codelineno-4-9"></a><span class="p">}</span>
+</span></code></pre></div>
+<p>Output:</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a>[Paijo, Bejo]
+</span><span id="__span-5-2"><a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a>[2, 5]
+</span><span id="__span-5-3"><a id="__codelineno-5-3" name="__codelineno-5-3" href="#__codelineno-5-3"></a>[Paijo=2, Bejo=5]
+</span><span id="__span-5-4"><a id="__codelineno-5-4" name="__codelineno-5-4" href="#__codelineno-5-4"></a>true
+</span><span id="__span-5-5"><a id="__codelineno-5-5" name="__codelineno-5-5" href="#__codelineno-5-5"></a>false
+</span></code></pre></div>
+<h2 id="menambah-banyak-data-sekaligus">Menambah Banyak Data Sekaligus<a class="headerlink" href="#menambah-banyak-data-sekaligus" title="Permanent link">&para;</a></h2>
+<ul>
+<li><code>putAll()</code> memasukkan semua isi map lain.</li>
+<li><code>getOrPut()</code> mengambil value. Jika key belum ada, value dari lambda disimpan lebih dulu.</li>
+</ul>
+<div class="language-kotlin highlight"><pre><span></span><code><span id="__span-6-1"><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a><span class="kd">fun</span><span class="w"> </span><span class="nf">main</span><span class="p">()</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-6-2"><a id="__codelineno-6-2" name="__codelineno-6-2" href="#__codelineno-6-2"></a><span class="w">    </span><span class="kd">val</span><span class="w"> </span><span class="nv">goats</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">mutableMapOf</span><span class="p">(</span><span class="s">"Paijo"</span><span class="w"> </span><span class="n">to</span><span class="w"> </span><span class="m">2</span><span class="p">)</span>
+</span><span id="__span-6-3"><a id="__codelineno-6-3" name="__codelineno-6-3" href="#__codelineno-6-3"></a>
+</span><span id="__span-6-4"><a id="__codelineno-6-4" name="__codelineno-6-4" href="#__codelineno-6-4"></a><span class="w">    </span><span class="n">goats</span><span class="p">.</span><span class="na">putAll</span><span class="p">(</span><span class="n">mapOf</span><span class="p">(</span><span class="s">"Bejo"</span><span class="w"> </span><span class="n">to</span><span class="w"> </span><span class="m">5</span><span class="p">,</span><span class="w"> </span><span class="s">"Tumini"</span><span class="w"> </span><span class="n">to</span><span class="w"> </span><span class="m">1</span><span class="p">))</span>
+</span><span id="__span-6-5"><a id="__codelineno-6-5" name="__codelineno-6-5" href="#__codelineno-6-5"></a><span class="w">    </span><span class="n">println</span><span class="p">(</span><span class="n">goats</span><span class="p">)</span>
+</span><span id="__span-6-6"><a id="__codelineno-6-6" name="__codelineno-6-6" href="#__codelineno-6-6"></a>
+</span><span id="__span-6-7"><a id="__codelineno-6-7" name="__codelineno-6-7" href="#__codelineno-6-7"></a><span class="w">    </span><span class="n">println</span><span class="p">(</span><span class="n">goats</span><span class="p">.</span><span class="na">getOrPut</span><span class="p">(</span><span class="s">"Paijo"</span><span class="p">)</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="m">100</span><span class="w"> </span><span class="p">})</span>
+</span><span id="__span-6-8"><a id="__codelineno-6-8" name="__codelineno-6-8" href="#__codelineno-6-8"></a><span class="w">    </span><span class="n">println</span><span class="p">(</span><span class="n">goats</span><span class="p">.</span><span class="na">getOrPut</span><span class="p">(</span><span class="s">"Mukidi"</span><span class="p">)</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="m">3</span><span class="w"> </span><span class="p">})</span>
+</span><span id="__span-6-9"><a id="__codelineno-6-9" name="__codelineno-6-9" href="#__codelineno-6-9"></a><span class="w">    </span><span class="n">println</span><span class="p">(</span><span class="n">goats</span><span class="p">)</span>
+</span><span id="__span-6-10"><a id="__codelineno-6-10" name="__codelineno-6-10" href="#__codelineno-6-10"></a><span class="p">}</span>
+</span></code></pre></div>
+<p>Output:</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-7-1"><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a>{Paijo=2, Bejo=5, Tumini=1}
+</span><span id="__span-7-2"><a id="__codelineno-7-2" name="__codelineno-7-2" href="#__codelineno-7-2"></a>2
+</span><span id="__span-7-3"><a id="__codelineno-7-3" name="__codelineno-7-3" href="#__codelineno-7-3"></a>3
+</span><span id="__span-7-4"><a id="__codelineno-7-4" name="__codelineno-7-4" href="#__codelineno-7-4"></a>{Paijo=2, Bejo=5, Tumini=1, Mukidi=3}
 </span></code></pre></div>
 
 

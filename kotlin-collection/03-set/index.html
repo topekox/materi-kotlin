@@ -4169,6 +4169,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#mengubah-banyak-data-sekaligus" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Mengubah Banyak Data Sekaligus
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -5314,6 +5325,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#mengubah-banyak-data-sekaligus" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Mengubah Banyak Data Sekaligus
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -5419,6 +5441,59 @@
 </span><span id="__span-3-5"><a id="__codelineno-3-5" name="__codelineno-3-5" href="#__codelineno-3-5"></a>[Villager(name=Painem)]
 </span></code></pre></div>
 <p><code>add()</code> mengembalikan <code>false</code> jika data sudah ada.</p>
+<h2 id="mengubah-banyak-data-sekaligus">Mengubah Banyak Data Sekaligus<a class="headerlink" href="#mengubah-banyak-data-sekaligus" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Function</th>
+<th>Kegunaan</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>addAll</code></td>
+<td>Menambahkan semua data</td>
+</tr>
+<tr>
+<td><code>removeAll</code></td>
+<td>Menghapus semua yang disebut</td>
+</tr>
+<tr>
+<td><code>retainAll</code></td>
+<td><strong>Mempertahankan</strong> yang disebut, sisanya dihapus</td>
+</tr>
+<tr>
+<td><code>clear</code></td>
+<td>Mengosongkan</td>
+</tr>
+</tbody>
+</table>
+<div class="language-kotlin highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="kd">fun</span><span class="w"> </span><span class="nf">main</span><span class="p">()</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-4-2"><a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a><span class="w">    </span><span class="kd">val</span><span class="w"> </span><span class="nv">members</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">mutableSetOf</span><span class="p">(</span><span class="s">"Paijo"</span><span class="p">)</span>
+</span><span id="__span-4-3"><a id="__codelineno-4-3" name="__codelineno-4-3" href="#__codelineno-4-3"></a>
+</span><span id="__span-4-4"><a id="__codelineno-4-4" name="__codelineno-4-4" href="#__codelineno-4-4"></a><span class="w">    </span><span class="n">members</span><span class="p">.</span><span class="na">addAll</span><span class="p">(</span><span class="n">listOf</span><span class="p">(</span><span class="s">"Bejo"</span><span class="p">,</span><span class="w"> </span><span class="s">"Tumini"</span><span class="p">,</span><span class="w"> </span><span class="s">"Painem"</span><span class="p">))</span>
+</span><span id="__span-4-5"><a id="__codelineno-4-5" name="__codelineno-4-5" href="#__codelineno-4-5"></a><span class="w">    </span><span class="n">println</span><span class="p">(</span><span class="n">members</span><span class="p">)</span>
+</span><span id="__span-4-6"><a id="__codelineno-4-6" name="__codelineno-4-6" href="#__codelineno-4-6"></a>
+</span><span id="__span-4-7"><a id="__codelineno-4-7" name="__codelineno-4-7" href="#__codelineno-4-7"></a><span class="w">    </span><span class="n">members</span><span class="p">.</span><span class="na">removeAll</span><span class="p">(</span><span class="n">setOf</span><span class="p">(</span><span class="s">"Bejo"</span><span class="p">))</span>
+</span><span id="__span-4-8"><a id="__codelineno-4-8" name="__codelineno-4-8" href="#__codelineno-4-8"></a><span class="w">    </span><span class="n">println</span><span class="p">(</span><span class="n">members</span><span class="p">)</span>
+</span><span id="__span-4-9"><a id="__codelineno-4-9" name="__codelineno-4-9" href="#__codelineno-4-9"></a>
+</span><span id="__span-4-10"><a id="__codelineno-4-10" name="__codelineno-4-10" href="#__codelineno-4-10"></a><span class="w">    </span><span class="n">members</span><span class="p">.</span><span class="na">retainAll</span><span class="p">(</span><span class="n">setOf</span><span class="p">(</span><span class="s">"Paijo"</span><span class="p">,</span><span class="w"> </span><span class="s">"Painem"</span><span class="p">))</span>
+</span><span id="__span-4-11"><a id="__codelineno-4-11" name="__codelineno-4-11" href="#__codelineno-4-11"></a><span class="w">    </span><span class="n">println</span><span class="p">(</span><span class="n">members</span><span class="p">)</span>
+</span><span id="__span-4-12"><a id="__codelineno-4-12" name="__codelineno-4-12" href="#__codelineno-4-12"></a>
+</span><span id="__span-4-13"><a id="__codelineno-4-13" name="__codelineno-4-13" href="#__codelineno-4-13"></a><span class="w">    </span><span class="n">members</span><span class="p">.</span><span class="na">clear</span><span class="p">()</span>
+</span><span id="__span-4-14"><a id="__codelineno-4-14" name="__codelineno-4-14" href="#__codelineno-4-14"></a><span class="w">    </span><span class="n">println</span><span class="p">(</span><span class="n">members</span><span class="p">)</span>
+</span><span id="__span-4-15"><a id="__codelineno-4-15" name="__codelineno-4-15" href="#__codelineno-4-15"></a><span class="p">}</span>
+</span></code></pre></div>
+<p>Output:</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a>[Paijo, Bejo, Tumini, Painem]
+</span><span id="__span-5-2"><a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a>[Paijo, Tumini, Painem]
+</span><span id="__span-5-3"><a id="__codelineno-5-3" name="__codelineno-5-3" href="#__codelineno-5-3"></a>[Paijo, Painem]
+</span><span id="__span-5-4"><a id="__codelineno-5-4" name="__codelineno-5-4" href="#__codelineno-5-4"></a>[]
+</span></code></pre></div>
+<div class="admonition tip">
+<p class="admonition-title">Membuang data kembar dari List</p>
+<p>Gunakan <code>distinct()</code>, misalnya <code>listOf("Bejo", "Bejo").distinct()</code> menghasilkan <code>[Bejo]</code>.</p>
+</div>
 <div class="admonition info">
 <p class="admonition-title">Urutan</p>
 <p><code>setOf</code> dan <code>mutableSetOf</code> menjaga urutan penambahan. Tidak semua jenis Set begitu, misalnya <code>HashSet</code>, jadi jangan bergantung pada urutan.</p>
