@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="160" height="160" role="img">
+  <title>Logo Kotlin</title>
+  <defs>
+    <linearGradient id="k" x1="48" y1="0" x2="0" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#E44857"/>
+      <stop offset="0.47" stop-color="#C711E1"/>
+      <stop offset="1" stop-color="#7F52FF"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#k)" d="M48 48H0V0h48L24 24z"/>
+</svg>

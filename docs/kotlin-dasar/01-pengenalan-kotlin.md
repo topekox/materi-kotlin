@@ -1,5 +1,7 @@
 # Pengenalan Kotlin
 
+![Logo Kotlin](../assets/images/kotlin/logo-kotlin.svg){ width="160" style="display:block;margin:0 auto" }
+
 ## Sejarah Kotlin
 
 Kotlin adalah bahasa pemrograman modern yang dikembangkan oleh JetBrains, muncul pada tahun 2011 sebagai solusi untuk mengatasi keterbatasan Java. Dengan fokus pada interoperabilitas dengan Java, Kotlin memungkinkan pengembang untuk memanfaatkan kode Java yang ada sambil menikmati sintaksis yang lebih ringkas dan fitur-fitur modern. Titik balik penting dalam sejarah Kotlin terjadi pada tahun 2017, ketika Google secara resmi mendukung Kotlin sebagai bahasa pemrograman untuk pengembangan Android. Dukungan ini mendorong adopsi Kotlin secara luas di kalangan pengembang Android dan memperkuat posisinya sebagai bahasa pemrograman yang relevan. Sejak itu, Kotlin terus berkembang pesat, dengan pembaruan berkala dari JetBrains yang menambahkan fitur-fitur baru dan meningkatkan kinerja. Saat ini, Kotlin digunakan dalam berbagai bidang, termasuk pengembangan Android, pengembangan web, dan pengembangan aplikasi lintas platform, serta memiliki dukungan yang kuat untuk pengembangan backend.

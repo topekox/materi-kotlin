@@ -66,3 +66,35 @@ Output:
 ```
 
 `Set` memakai `Iterator` biasa. `Map` tidak punya iterator sendiri, tetapi `entries`-nya punya.
+
+## Index dan Penambahan Data
+
+`ListIterator` juga tahu posisinya lewat `nextIndex()` dan `previousIndex()`. Pada `MutableList`, iterator bisa menyisipkan data dengan `add()`:
+
+```kotlin
+fun main() {
+    val queue = mutableListOf("Paijo", "Bejo")
+    val iterator = queue.listIterator()
+
+    while (iterator.hasNext()) {
+        val index = iterator.nextIndex()
+        val name = iterator.next()
+        println("$index: $name")
+        if (name == "Paijo") iterator.add("Tumini")
+    }
+
+    println(queue)
+    println(iterator.previousIndex())
+}
+```
+
+Output:
+
+```text
+0: Paijo
+2: Bejo
+[Paijo, Tumini, Bejo]
+2
+```
+
+Data yang baru disisipkan dilewati, sehingga tidak dibaca ulang oleh `next()`.

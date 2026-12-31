@@ -11,8 +11,8 @@ Named Argument sangat berguna ketika sebuah function memiliki banyak parameter a
 Perhatikan function berikut:
 
 ```kotlin
-fun sayHello(firstName: String, midleName: String, lastName: String) {
-    println("Hello $firstName $midleName $lastName")
+fun sayHello(firstName: String, middleName: String, lastName: String) {
+    println("Hello $firstName $middleName $lastName")
 }
 ```
 
@@ -20,7 +20,7 @@ Function tersebut memiliki tiga parameter:
 
 ```text
 firstName
-midleName
+middleName
 lastName
 ```
 
@@ -34,7 +34,7 @@ Kotlin akan memasukkan argument berdasarkan urutan parameter:
 
 ```text
 firstName = "Ade"
-midleName = "Agustian"
+middleName = "Agustian"
 lastName = "Laksono"
 ```
 
@@ -54,7 +54,7 @@ Contoh:
 sayHello(
     firstName = "Ucup",
     lastName = "Topekox",
-    midleName = "Bahlul"
+    middleName = "Bahlul"
 )
 ```
 
@@ -64,7 +64,7 @@ Function didefinisikan dengan urutan:
 
 ```kotlin
 firstName
-midleName
+middleName
 lastName
 ```
 
@@ -73,7 +73,7 @@ Tetapi ketika dipanggil:
 ```kotlin
 firstName = "Ucup"
 lastName = "Topekox"
-midleName = "Bahlul"
+middleName = "Bahlul"
 ```
 
 Kotlin tetap dapat mengetahui nilai masing-masing parameter karena kita menyebutkan nama parameternya.
@@ -81,8 +81,8 @@ Kotlin tetap dapat mengetahui nilai masing-masing parameter karena kita menyebut
 ## Contoh Program Lengkap
 
 ```kotlin
-fun sayHello(firstName: String, midleName: String, lastName: String) {
-    println("Hello $firstName $midleName $lastName")
+fun sayHello(firstName: String, middleName: String, lastName: String) {
+    println("Hello $firstName $middleName $lastName")
 }
 
 fun main() {
@@ -94,7 +94,7 @@ fun main() {
     sayHello(
         firstName = "Ucup",
         lastName = "Topekox",
-        midleName = "Bahlul"
+        middleName = "Bahlul"
     )
 }
 ```
@@ -124,7 +124,7 @@ Kotlin akan membaca:
 Parameter       Argument
 
 firstName   →   "Ade"
-midleName   →   "Agustian"
+middleName   →   "Agustian"
 lastName    →   "Laksono"
 ```
 
@@ -136,7 +136,7 @@ Argument diberikan berdasarkan nama parameter.
 sayHello(
     firstName = "Ucup",
     lastName = "Topekox",
-    midleName = "Bahlul"
+    middleName = "Bahlul"
 )
 ```
 
@@ -145,7 +145,7 @@ Kotlin akan membaca:
 ```text
 firstName  → "Ucup"
 lastName   → "Topekox"
-midleName  → "Bahlul"
+middleName  → "Bahlul"
 ```
 
 Urutan argument tidak menjadi masalah karena nama parameter sudah ditentukan.
@@ -191,10 +191,10 @@ Contoh:
 ```kotlin
 fun sayHello(
     firstName: String,
-    midleName: String,
+    middleName: String,
     lastName: String
 ) {
-    println("Hello $firstName $midleName $lastName")
+    println("Hello $firstName $middleName $lastName")
 }
 ```
 
@@ -204,7 +204,7 @@ Kita dapat memanggil:
 sayHello(
     "Ucup",
     lastName = "Topekox",
-    midleName = "Bahlul"
+    middleName = "Bahlul"
 )
 ```
 
@@ -314,7 +314,7 @@ Dengan Named Argument:
 sayHello(
     firstName = "Ucup",
     lastName = "Topekox",
-    midleName = "Bahlul"
+    middleName = "Bahlul"
 )
 ```
 

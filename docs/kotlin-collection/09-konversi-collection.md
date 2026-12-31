@@ -30,3 +30,29 @@ Output:
 [Paijo]
 [Paijo, Bejo]
 ```
+
+## Menjadi Map
+
+List berisi `Pair` bisa diubah menjadi `Map` dengan `toMap()`. Untuk salinan yang bisa diubah, gunakan `toMutableMap()`.
+
+```kotlin
+fun main() {
+    val pairs = listOf("Paijo" to 2, "Bejo" to 5)
+    val goats = pairs.toMap()
+
+    val copy = goats.toMutableMap()
+    copy["Tumini"] = 1
+
+    println(goats)
+    println(copy)
+    println(goats.toList())
+}
+```
+
+Output:
+
+```text
+{Paijo=2, Bejo=5}
+{Paijo=2, Bejo=5, Tumini=1}
+[(Paijo, 2), (Bejo, 5)]
+```

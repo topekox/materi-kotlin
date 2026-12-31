@@ -33,3 +33,30 @@ Panen: 10 40 30
 ```
 
 `reduceRight` dan `foldRight` berjalan dari belakang. Perhatikan urutan parameter lambdanya terbalik. `reduce` pada collection kosong melempar exception.
+
+## Varian dengan Index
+
+| Function | Arah | Nilai awal |
+|---|---|---|
+| `reduceIndexed` | Dari depan | Data pertama |
+| `foldIndexed` | Dari depan | Ditentukan |
+| `reduceRightIndexed` | Dari belakang | Data terakhir |
+| `foldRightIndexed` | Dari belakang | Ditentukan |
+
+```kotlin
+fun main() {
+    val numbers = listOf(1, 2, 3)
+
+    println(numbers.reduceIndexed { index, total, value -> total + index * value })
+    println(numbers.reduceRightIndexed { index, value, total -> total + index * value })
+    println(numbers.foldRightIndexed("") { index, value, text -> "$text($index=$value)" })
+}
+```
+
+Output:
+
+```text
+9
+5
+(2=3)(1=2)(0=1)
+```

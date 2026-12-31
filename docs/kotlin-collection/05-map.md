@@ -56,3 +56,54 @@ Output:
 0
 {Bejo=7000}
 ```
+
+## Membaca Isi Map
+
+```kotlin
+fun main() {
+    val goats = mapOf("Paijo" to 2, "Bejo" to 5)
+
+    println(goats.keys)
+    println(goats.values)
+    println(goats.entries)
+    println(goats.containsKey("Paijo"))
+    println(goats.containsValue(10))
+}
+```
+
+Output:
+
+```text
+[Paijo, Bejo]
+[2, 5]
+[Paijo=2, Bejo=5]
+true
+false
+```
+
+## Menambah Banyak Data Sekaligus
+
+- `putAll()` memasukkan semua isi map lain.
+- `getOrPut()` mengambil value. Jika key belum ada, value dari lambda disimpan lebih dulu.
+
+```kotlin
+fun main() {
+    val goats = mutableMapOf("Paijo" to 2)
+
+    goats.putAll(mapOf("Bejo" to 5, "Tumini" to 1))
+    println(goats)
+
+    println(goats.getOrPut("Paijo") { 100 })
+    println(goats.getOrPut("Mukidi") { 3 })
+    println(goats)
+}
+```
+
+Output:
+
+```text
+{Paijo=2, Bejo=5, Tumini=1}
+2
+3
+{Paijo=2, Bejo=5, Tumini=1, Mukidi=3}
+```

@@ -54,5 +54,44 @@ true
 
 `add()` mengembalikan `false` jika data sudah ada.
 
+## Mengubah Banyak Data Sekaligus
+
+| Function | Kegunaan |
+|---|---|
+| `addAll` | Menambahkan semua data |
+| `removeAll` | Menghapus semua yang disebut |
+| `retainAll` | **Mempertahankan** yang disebut, sisanya dihapus |
+| `clear` | Mengosongkan |
+
+```kotlin
+fun main() {
+    val members = mutableSetOf("Paijo")
+
+    members.addAll(listOf("Bejo", "Tumini", "Painem"))
+    println(members)
+
+    members.removeAll(setOf("Bejo"))
+    println(members)
+
+    members.retainAll(setOf("Paijo", "Painem"))
+    println(members)
+
+    members.clear()
+    println(members)
+}
+```
+
+Output:
+
+```text
+[Paijo, Bejo, Tumini, Painem]
+[Paijo, Tumini, Painem]
+[Paijo, Painem]
+[]
+```
+
+!!! tip "Membuang data kembar dari List"
+    Gunakan `distinct()`, misalnya `listOf("Bejo", "Bejo").distinct()` menghasilkan `[Bejo]`.
+
 !!! info "Urutan"
     `setOf` dan `mutableSetOf` menjaga urutan penambahan. Tidak semua jenis Set begitu, misalnya `HashSet`, jadi jangan bergantung pada urutan.
