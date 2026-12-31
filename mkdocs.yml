@@ -222,6 +222,33 @@ nav:
       - "Membuat Distribution File": gradle/09-distribution-file.md
       - "Multi Module Project": gradle/10-multi-module.md
       - "Latihan": gradle/11-latihan.md
+  - Kotlin Unit Test:
+      - kotlin-unit-test/index.md
+      - "Pengenalan Software Testing": kotlin-unit-test/01-pengenalan-software-testing.md
+      - "Pengenalan JUnit": kotlin-unit-test/02-pengenalan-junit.md
+      - "Membuat Test": kotlin-unit-test/03-membuat-test.md
+      - "Menggunakan Assertions": kotlin-unit-test/04-assertions.md
+      - "Mengubah Nama Test": kotlin-unit-test/05-nama-test.md
+      - "Menonaktifkan Test": kotlin-unit-test/06-menonaktifkan-test.md
+      - "Sebelum dan Setelah Test": kotlin-unit-test/07-sebelum-setelah-test.md
+      - "Membatalkan Test": kotlin-unit-test/08-membatalkan-test.md
+      - "Menggunakan Assumptions": kotlin-unit-test/09-assumptions.md
+      - "Test Berdasarkan Kondisi": kotlin-unit-test/10-test-berdasarkan-kondisi.md
+      - "Menggunakan Tag": kotlin-unit-test/11-tag.md
+      - "Urutan Eksekusi Test": kotlin-unit-test/12-urutan-eksekusi.md
+      - "Siklus Hidup Test": kotlin-unit-test/13-siklus-hidup.md
+      - "Test di Dalam Test": kotlin-unit-test/14-nested-test.md
+      - "Informasi Test": kotlin-unit-test/15-informasi-test.md
+      - "Dependency Injection di Test": kotlin-unit-test/16-dependency-injection.md
+      - "Pewarisan di Test": kotlin-unit-test/17-pewarisan.md
+      - "Test Berulang": kotlin-unit-test/18-test-berulang.md
+      - "Test dengan Parameter": kotlin-unit-test/19-parameterized-test.md
+      - "Timeout di Test": kotlin-unit-test/20-timeout.md
+      - "Eksekusi Test Secara Paralel": kotlin-unit-test/21-test-paralel.md
+      - "Pengenalan Mocking": kotlin-unit-test/22-pengenalan-mocking.md
+      - "Mocking di Test": kotlin-unit-test/23-mocking-di-test.md
+      - "Verifikasi di Mocking": kotlin-unit-test/24-verifikasi-mocking.md
+      - "Latihan": kotlin-unit-test/25-latihan.md
 
 # --- Plugins ----------------------------------------------------------------
 plugins:

@@ -28,6 +28,10 @@ Materi belajar pemrograman **Kotlin** dalam bahasa Indonesia.
 
     Build, task, dependency, distribusi, multi module, dan latihan dalam 11 sub bab.
 
+- :material-test-tube: **[Kotlin Unit Test](kotlin-unit-test/index.md)**
+
+    JUnit, assertion, lifecycle, parameterized test, mocking, dan latihan dalam 25 sub bab.
+
 </div>
 
 ## Apa itu Kotlin?
@@ -39,6 +43,6 @@ dipakai untuk aplikasi Android dan juga untuk aplikasi server.
 ## Cara belajar
 
 1. Siapkan JDK dan Kotlin lewat halaman [Persiapan](persiapan/index.md).
-2. Ikuti sub bab [Kotlin Dasar](kotlin-dasar/index.md) sesuai urutan, lalu lanjutkan ke [Kotlin OOP](kotlin-oop/index.md), [Kotlin Generic](kotlin-generic/index.md), [Kotlin Collection](kotlin-collection/index.md), dan [Gradle](gradle/index.md).
+2. Ikuti sub bab [Kotlin Dasar](kotlin-dasar/index.md) sesuai urutan, lalu lanjutkan ke [Kotlin OOP](kotlin-oop/index.md), [Kotlin Generic](kotlin-generic/index.md), [Kotlin Collection](kotlin-collection/index.md), [Gradle](gradle/index.md), dan [Kotlin Unit Test](kotlin-unit-test/index.md).
 3. Ketik sendiri kodenya, lalu jalankan.
 4. Cocokkan hasilnya dengan keluaran yang diharapkan.
