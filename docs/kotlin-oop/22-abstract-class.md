@@ -35,5 +35,11 @@ fun main() {
 }
 ```
 
+Pesan error compiler:
+
+```text
+error: cannot create an instance of an abstract class.
+```
+
 !!! info "Tidak perlu `open`"
     Abstract class otomatis bisa diwariskan.

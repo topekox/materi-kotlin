@@ -19,6 +19,13 @@ fun main() {
 }
 ```
 
+Output:
+
+```text
+13
+Exception in thread "main" java.lang.ClassCastException: class java.lang.Integer cannot be cast to class java.lang.String
+```
+
 Kesalahan baru ketahuan ketika program berjalan, berupa `ClassCastException`.
 
 ## Dengan Generic

@@ -55,6 +55,13 @@ fun main() {
 }
 ```
 
+Output:
+
+```text
+Terbang
+Exception in thread "main" java.lang.UnsupportedOperationException: Bebek karet tidak bisa terbang
+```
+
 `RubberDuck` terpaksa mewarisi `fly()` yang tidak cocok baginya. Kode ini lolos compiler, tetapi gagal saat dijalankan.
 
 ## Solusi dengan Composition

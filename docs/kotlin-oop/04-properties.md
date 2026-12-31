@@ -60,5 +60,11 @@ fun main() {
 }
 ```
 
+Pesan error compiler:
+
+```text
+error: 'val' cannot be reassigned.
+```
+
 !!! info "`val` pada variable dan `var` pada properties"
     `val bambang` berarti variable-nya tidak bisa diganti ke object lain. Properties `var` di dalam object tersebut tetap bisa diubah.

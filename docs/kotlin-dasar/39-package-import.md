@@ -125,6 +125,12 @@ fun main() {
 }
 ```
 
+Pesan error compiler:
+
+```text
+error: unresolved reference 'sayHello'.
+```
+
 Kode tersebut tidak dapat langsung menggunakan `sayHello()` karena function tersebut berada di package berbeda.
 
 Kita membutuhkan `import`.
@@ -143,6 +149,12 @@ import com.example.util.sayHello
 fun main() {
     sayHello()
 }
+```
+
+Output (dijalankan bersama file di package `util`):
+
+```text
+Hello World
 ```
 
 Bagian:
@@ -302,6 +314,13 @@ fun main() {
     sayHello()
     sayGoodbye()
 }
+```
+
+Output (dijalankan bersama file di package `util`):
+
+```text
+Hello
+Goodbye
 ```
 
 Namun, penggunaan wildcard sebaiknya dilakukan dengan pertimbangan yang baik agar dependency yang digunakan tetap jelas.
@@ -610,6 +629,12 @@ fun main() {
 }
 ```
 
+Output:
+
+```text
+3.141592653589793
+```
+
 Kita dapat langsung menggunakan:
 
 ```kotlin
@@ -658,6 +683,12 @@ import com.example.util.sayHello
 fun main() {
     sayHello()
 }
+```
+
+Output (dijalankan bersama file di package `util`):
+
+```text
+Hello World
 ```
 
 Kotlin juga mendukung import dengan alias:

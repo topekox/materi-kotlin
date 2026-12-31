@@ -16,6 +16,12 @@ fun main() {
 }
 ```
 
+Output:
+
+```text
+Hello World
+```
+
 Ketika program dijalankan, Kotlin akan memulai eksekusi dari function:
 
 ```kotlin
@@ -40,6 +46,12 @@ fun main(args: Array<String>) {
 }
 ```
 
+Output:
+
+```text
+Hello World
+```
+
 Pada contoh tersebut:
 
 ```kotlin
@@ -62,6 +74,12 @@ Contoh:
 fun main(arguments: Array<String>) {
     println("Hello World")
 }
+```
+
+Output:
+
+```text
+Hello World
 ```
 
 ## Apa Itu `Array<String>`?
@@ -482,6 +500,12 @@ fun main() {
 }
 ```
 
+Output:
+
+```text
+Hello World
+```
+
 Dan bentuk dengan parameter:
 
 ```kotlin
@@ -547,12 +571,24 @@ fun main() {
 }
 ```
 
+Output:
+
+```text
+Hello World
+```
+
 Sedangkan jika ingin menerima command-line argument:
 
 ```kotlin
 fun main(args: Array<String>) {
     println(args[0])
 }
+```
+
+Output (dijalankan tanpa argument):
+
+```text
+Exception in thread "main" java.lang.ArrayIndexOutOfBoundsException: Index 0 out of bounds for length 0
 ```
 
 `args` memiliki tipe:

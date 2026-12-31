@@ -613,6 +613,15 @@ fun main() {
 }
 ```
 
+Output:
+
+```text
+Function Increment
+Function Increment
+Function Increment
+3
+```
+
 Function `functionIncrement()` dapat mengakses:
 
 ```kotlin

@@ -56,6 +56,13 @@ fun main() {
 }
 ```
 
+Pesan error compiler:
+
+```text
+error: argument type mismatch: actual type is 'Password', but 'Username' was expected.
+error: argument type mismatch: actual type is 'Username', but 'Password' was expected.
+```
+
 ## Aturan
 
 - Primary constructor hanya memiliki satu properties, dan harus `val`.

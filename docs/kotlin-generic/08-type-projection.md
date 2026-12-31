@@ -17,6 +17,12 @@ fun main() {
 }
 ```
 
+Pesan error compiler:
+
+```text
+error: argument type mismatch: actual type is 'Box<String>', but 'Box<Any>' was expected.
+```
+
 **Type projection** menambahkan `out` atau `in` di tempat pemakaian, bukan di deklarasi class:
 
 ```kotlin

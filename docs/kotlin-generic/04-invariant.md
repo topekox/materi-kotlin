@@ -16,6 +16,13 @@ fun main() {
 }
 ```
 
+Pesan error compiler:
+
+```text
+error: initializer type mismatch: expected 'Box<Any>', actual 'Box<String>'.
+error: initializer type mismatch: expected 'Box<String>', actual 'Box<Any>'.
+```
+
 ## Mengapa Dilarang?
 
 Andaikan baris `val anything: Box<Any> = text` diperbolehkan:

@@ -37,6 +37,12 @@ fun main() {
 }
 ```
 
+Pesan error compiler:
+
+```text
+error: no value passed for parameter 'paramBrand'.
+```
+
 ## Default Value dan Named Argument
 
 Sama seperti function, parameter constructor dapat memiliki nilai default dan dipanggil dengan nama:

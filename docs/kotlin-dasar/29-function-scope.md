@@ -18,6 +18,12 @@ fun main() {
 }
 ```
 
+Output:
+
+```text
+Hello World
+```
+
 Pada contoh tersebut, function `sayHello()` dibuat di dalam function `main()`.
 
 Karena `sayHello()` berada di dalam `main()`, function tersebut hanya dapat digunakan di dalam scope `main()`.
@@ -96,6 +102,12 @@ fun main() {
 }
 ```
 
+Output:
+
+```text
+Hello World
+```
+
 Pada contoh tersebut, `sayHello()` dibuat di level file, bukan di dalam `main()`.
 
 Karena itu, function `main()` dapat mengakses `sayHello()`.
@@ -117,6 +129,13 @@ fun main() {
 }
 ```
 
+Output:
+
+```text
+Hello World
+Hello World
+```
+
 Function `sayHello()` dapat dipanggil dari `main()` maupun `test()`.
 
 ## Perbandingan Local Function dan Function Level File
@@ -133,6 +152,12 @@ fun main() {
 }
 ```
 
+Output:
+
+```text
+Hello World
+```
+
 Function `sayHello()` hanya dapat digunakan di dalam scope `main()`.
 
 ### Function Level File
@@ -145,6 +170,12 @@ fun sayHello() {
 fun main() {
     sayHello()
 }
+```
+
+Output:
+
+```text
+Hello World
 ```
 
 Function `sayHello()` berada di level file sehingga dapat digunakan oleh function lain yang memiliki akses terhadapnya.
@@ -169,6 +200,16 @@ fun main() {
     println("Nama: Ucup")
     println("Umur: 25")
 }
+```
+
+Output:
+
+```text
+================
+Data Pengguna
+================
+Nama: Ucup
+Umur: 25
 ```
 
 Function `printHeader()` hanya digunakan oleh `main()`, sehingga dapat dibuat sebagai local function.
@@ -220,6 +261,12 @@ fun main() {
 }
 ```
 
+Output:
+
+```text
+Hello World
+```
+
 Pada contoh tersebut, `sayHello()` hanya dapat digunakan di dalam scope `main()`.
 
 Sedangkan function yang dibuat di luar function lain memiliki scope yang lebih luas:
@@ -232,6 +279,12 @@ fun sayHello() {
 fun main() {
     sayHello()
 }
+```
+
+Output:
+
+```text
+Hello World
 ```
 
 Jadi, prinsip sederhananya:

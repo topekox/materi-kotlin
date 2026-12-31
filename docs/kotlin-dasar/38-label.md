@@ -542,6 +542,22 @@ fun main() {
 }
 ```
 
+Output:
+
+```text
+1 x 1 = 1
+1 x 2 = 2
+1 x 3 = 3
+1 x 4 = 4
+1 x 5 = 5
+1 x 6 = 6
+...
+10 x 1 = 10
+10 x 2 = 20
+10 x 3 = 30
+10 x 4 = 40
+```
+
 ## Jenis Penggunaan Label
 
 Label dapat digunakan untuk beberapa kebutuhan.

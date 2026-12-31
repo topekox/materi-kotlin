@@ -60,6 +60,13 @@ fun main() {
 }
 ```
 
+Pesan error compiler:
+
+```text
+error: cannot access 'val secret: String': it is private in '/Teacher'.
+error: cannot access 'fun prepare(): Unit': it is protected in '/Teacher'.
+```
+
 ## Constructor Private
 
 Constructor juga bisa dibatasi. Kata kunci `constructor` wajib ditulis:

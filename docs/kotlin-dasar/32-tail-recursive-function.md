@@ -125,6 +125,22 @@ fun main() {
 }
 ```
 
+Output:
+
+```text
+100000
+99999
+99998
+99997
+99996
+99995
+...
+3
+2
+1
+0
+```
+
 Pada contoh tersebut:
 
 ```kotlin
