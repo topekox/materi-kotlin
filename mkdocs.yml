@@ -209,6 +209,19 @@ nav:
       - "Properties di Map": kotlin-collection/40-properties-di-map.md
       - "Destructuring Declaration di Map": kotlin-collection/41-destructuring-di-map.md
       - "Latihan": kotlin-collection/42-latihan.md
+  - Gradle:
+      - gradle/index.md
+      - "Pengenalan Gradle": gradle/01-pengenalan-gradle.md
+      - "Menginstall Gradle": gradle/02-menginstall-gradle.md
+      - "Membuat Project": gradle/03-membuat-project.md
+      - "Struktur Project": gradle/04-struktur-project.md
+      - "Gradle Task": gradle/05-gradle-task.md
+      - "Gradle Properties": gradle/06-gradle-properties.md
+      - "Build Project": gradle/07-build-project.md
+      - "Dependency Management": gradle/08-dependency-management.md
+      - "Membuat Distribution File": gradle/09-distribution-file.md
+      - "Multi Module Project": gradle/10-multi-module.md
+      - "Latihan": gradle/11-latihan.md
 
 # --- Plugins ----------------------------------------------------------------
 plugins:
