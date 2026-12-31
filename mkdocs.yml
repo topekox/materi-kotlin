@@ -249,6 +249,65 @@ nav:
       - "Mocking di Test": kotlin-unit-test/23-mocking-di-test.md
       - "Verifikasi di Mocking": kotlin-unit-test/24-verifikasi-mocking.md
       - "Latihan": kotlin-unit-test/25-latihan.md
+  - Kotlin Coroutine:
+      - kotlin-coroutine/index.md
+      - "Pendahuluan": kotlin-coroutine/01-pendahuluan.md
+      - "Pengenalan Parallel Programming": kotlin-coroutine/02-parallel-programming.md
+      - "Membuat Project": kotlin-coroutine/03-membuat-project.md
+      - "Thread Utama": kotlin-coroutine/04-thread-utama.md
+      - "Membuat Thread": kotlin-coroutine/05-membuat-thread.md
+      - "Multiple Thread": kotlin-coroutine/06-multiple-thread.md
+      - "Menggunakan Executor Service": kotlin-coroutine/07-executor-service.md
+      - "Future": kotlin-coroutine/08-future.md
+      - "Pengenalan Concurrency Programming": kotlin-coroutine/09-concurrency-programming.md
+      - "Pengenalan Coroutine": kotlin-coroutine/10-pengenalan-coroutine.md
+      - "Membuat Coroutine": kotlin-coroutine/11-membuat-coroutine.md
+      - "Coroutine Sangat Ringan": kotlin-coroutine/12-coroutine-ringan.md
+      - "Job": kotlin-coroutine/13-job.md
+      - "joinAll Function": kotlin-coroutine/14-joinall.md
+      - "Cancellable Coroutine": kotlin-coroutine/15-cancellable-coroutine.md
+      - "Setelah Coroutine di Cancel": kotlin-coroutine/16-setelah-cancel.md
+      - "Timeout": kotlin-coroutine/17-timeout.md
+      - "Sequential Suspend Function": kotlin-coroutine/18-sequential-suspend.md
+      - "Async Function": kotlin-coroutine/19-async.md
+      - "awaitAll Function": kotlin-coroutine/20-awaitall.md
+      - "Coroutine Context": kotlin-coroutine/21-coroutine-context.md
+      - "Coroutine Dispatcher": kotlin-coroutine/22-dispatcher.md
+      - "Membuat Coroutine Dispatcher": kotlin-coroutine/23-membuat-dispatcher.md
+      - "withContext Function": kotlin-coroutine/24-withcontext.md
+      - "Non Cancellable Coroutine": kotlin-coroutine/25-non-cancellable.md
+      - "Coroutine Scope": kotlin-coroutine/26-coroutine-scope.md
+      - "coroutineScope Function": kotlin-coroutine/27-coroutinescope-function.md
+      - "Coroutine Scope Parent & Child": kotlin-coroutine/28-scope-parent-child.md
+      - "Coroutine Parent & Child": kotlin-coroutine/29-coroutine-parent-child.md
+      - "cancelChildren Function": kotlin-coroutine/30-cancelchildren.md
+      - "Memberi Nama Coroutine": kotlin-coroutine/31-nama-coroutine.md
+      - "Menggabungkan Context Element": kotlin-coroutine/32-context-element.md
+      - "yield Function": kotlin-coroutine/33-yield.md
+      - "awaitCancellation Function": kotlin-coroutine/34-awaitcancellation.md
+      - "Exception Handling": kotlin-coroutine/35-exception-handling.md
+      - "Supervisor Job": kotlin-coroutine/36-supervisor-job.md
+      - "supervisorScope Function": kotlin-coroutine/37-supervisorscope.md
+      - "Exception Handler di Job vs Supervisor Job": kotlin-coroutine/38-exception-handler-job.md
+      - "Mutex": kotlin-coroutine/39-mutex.md
+      - "Semaphore": kotlin-coroutine/40-semaphore.md
+      - "Asynchronous Flow": kotlin-coroutine/41-flow.md
+      - "Flow Operator": kotlin-coroutine/42-flow-operator.md
+      - "Flow Exception": kotlin-coroutine/43-flow-exception.md
+      - "Cancellable Flow": kotlin-coroutine/44-cancellable-flow.md
+      - "Channel": kotlin-coroutine/45-channel.md
+      - "Channel Backpressure": kotlin-coroutine/46-channel-backpressure.md
+      - "Channel Buffer Overflow": kotlin-coroutine/47-channel-buffer-overflow.md
+      - "Channel Undelivered Element": kotlin-coroutine/48-channel-undelivered-element.md
+      - "produce Function": kotlin-coroutine/49-produce.md
+      - "Broadcast Channel": kotlin-coroutine/50-broadcast-channel.md
+      - "Conflated Broadcast Channel": kotlin-coroutine/51-conflated-broadcast-channel.md
+      - "Actor": kotlin-coroutine/52-actor.md
+      - "ticker Function": kotlin-coroutine/53-ticker.md
+      - "Shared Flow": kotlin-coroutine/54-shared-flow.md
+      - "State Flow": kotlin-coroutine/55-state-flow.md
+      - "select Function": kotlin-coroutine/56-select.md
+      - "Latihan": kotlin-coroutine/57-latihan.md
 
 # --- Plugins ----------------------------------------------------------------
 plugins:

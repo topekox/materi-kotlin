@@ -1,0 +1,75 @@
+# Kotlin Coroutine
+
+Bab ini membahas **coroutine**: menjalankan banyak pekerjaan secara bersamaan dengan ringan, sampai Flow dan Channel.
+
+!!! note "Versi yang dipakai"
+    Contoh ditulis untuk **kotlinx.coroutines 1.11.0** dan **JDK 21**.
+
+## Daftar sub bab
+
+1. [Pendahuluan](01-pendahuluan.md)
+2. [Pengenalan Parallel Programming](02-parallel-programming.md)
+3. [Membuat Project](03-membuat-project.md)
+4. [Thread Utama](04-thread-utama.md)
+5. [Membuat Thread](05-membuat-thread.md)
+6. [Multiple Thread](06-multiple-thread.md)
+7. [Menggunakan Executor Service](07-executor-service.md)
+8. [Future](08-future.md)
+9. [Pengenalan Concurrency Programming](09-concurrency-programming.md)
+10. [Pengenalan Coroutine](10-pengenalan-coroutine.md)
+11. [Membuat Coroutine](11-membuat-coroutine.md)
+12. [Coroutine Sangat Ringan](12-coroutine-ringan.md)
+13. [Job](13-job.md)
+14. [joinAll Function](14-joinall.md)
+15. [Cancellable Coroutine](15-cancellable-coroutine.md)
+16. [Setelah Coroutine di Cancel](16-setelah-cancel.md)
+17. [Timeout](17-timeout.md)
+18. [Sequential Suspend Function](18-sequential-suspend.md)
+19. [Async Function](19-async.md)
+20. [awaitAll Function](20-awaitall.md)
+21. [Coroutine Context](21-coroutine-context.md)
+22. [Coroutine Dispatcher](22-dispatcher.md)
+23. [Membuat Coroutine Dispatcher](23-membuat-dispatcher.md)
+24. [withContext Function](24-withcontext.md)
+25. [Non Cancellable Coroutine](25-non-cancellable.md)
+26. [Coroutine Scope](26-coroutine-scope.md)
+27. [coroutineScope Function](27-coroutinescope-function.md)
+28. [Coroutine Scope Parent & Child](28-scope-parent-child.md)
+29. [Coroutine Parent & Child](29-coroutine-parent-child.md)
+30. [cancelChildren Function](30-cancelchildren.md)
+31. [Memberi Nama Coroutine](31-nama-coroutine.md)
+32. [Menggabungkan Context Element](32-context-element.md)
+33. [yield Function](33-yield.md)
+34. [awaitCancellation Function](34-awaitcancellation.md)
+35. [Exception Handling](35-exception-handling.md)
+36. [Supervisor Job](36-supervisor-job.md)
+37. [supervisorScope Function](37-supervisorscope.md)
+38. [Exception Handler di Job vs Supervisor Job](38-exception-handler-job.md)
+39. [Mutex](39-mutex.md)
+40. [Semaphore](40-semaphore.md)
+41. [Asynchronous Flow](41-flow.md)
+42. [Flow Operator](42-flow-operator.md)
+43. [Flow Exception](43-flow-exception.md)
+44. [Cancellable Flow](44-cancellable-flow.md)
+45. [Channel](45-channel.md)
+46. [Channel Backpressure](46-channel-backpressure.md)
+47. [Channel Buffer Overflow](47-channel-buffer-overflow.md)
+48. [Channel Undelivered Element](48-channel-undelivered-element.md)
+49. [produce Function](49-produce.md)
+50. [Broadcast Channel](50-broadcast-channel.md)
+51. [Conflated Broadcast Channel](51-conflated-broadcast-channel.md)
+52. [Actor](52-actor.md)
+53. [ticker Function](53-ticker.md)
+54. [Shared Flow](54-shared-flow.md)
+55. [State Flow](55-state-flow.md)
+56. [select Function](56-select.md)
+57. [Latihan](57-latihan.md)
+
+## Referensi
+
+Urutan topik bab ini mengikuti materi **Kotlin Coroutine** karya **Eko Kurniawan Khannedy** (Programmer Zaman Now). Penjelasan ditulis ulang, dan contohnya disesuaikan dengan versi library yang lebih baru.
+
+- [Slide Kotlin Coroutine](https://docs.google.com/presentation/d/1HKWwDaJQXk7dvqyk-HErDgaWDJ9t2awd5yLdjAZDh64/edit)
+- [Kode belajar-kotlin-coroutine](https://github.com/ProgrammerZamanNow/belajar-kotlin-coroutine)
+- [Kursus Pemrograman Kotlin: Pemula sampai Mahir](https://www.udemy.com/course/pemrograman-kotlin-pemula-sampai-mahir/)
+- [Dokumentasi resmi Coroutine](https://kotlinlang.org/docs/coroutines-overview.html)
