@@ -20,6 +20,10 @@ Materi belajar pemrograman **Kotlin** dalam bahasa Indonesia.
 
     Generic class dan function, variance, type erasure, delegate, dan latihan dalam 16 sub bab.
 
+- :material-format-list-bulleted: **[Kotlin Collection](kotlin-collection/index.md)**
+
+    List, Set, Map, operasi collection, sequence, dan latihan dalam 42 sub bab.
+
 </div>
 
 ## Apa itu Kotlin?
@@ -31,6 +35,6 @@ dipakai untuk aplikasi Android dan juga untuk aplikasi server.
 ## Cara belajar
 
 1. Siapkan JDK dan Kotlin lewat halaman [Persiapan](persiapan/index.md).
-2. Ikuti sub bab [Kotlin Dasar](kotlin-dasar/index.md) sesuai urutan, lalu lanjutkan ke [Kotlin OOP](kotlin-oop/index.md) dan [Kotlin Generic](kotlin-generic/index.md).
+2. Ikuti sub bab [Kotlin Dasar](kotlin-dasar/index.md) sesuai urutan, lalu lanjutkan ke [Kotlin OOP](kotlin-oop/index.md), [Kotlin Generic](kotlin-generic/index.md), dan [Kotlin Collection](kotlin-collection/index.md).
 3. Ketik sendiri kodenya, lalu jalankan.
 4. Cocokkan hasilnya dengan keluaran yang diharapkan.

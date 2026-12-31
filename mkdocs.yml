@@ -165,6 +165,50 @@ nav:
       - ObservableProperty Class: kotlin-generic/14-observableproperty.md
       - Generic Extension Function: kotlin-generic/15-generic-extension-function.md
       - Latihan: kotlin-generic/16-latihan.md
+  - Kotlin Collection:
+      - kotlin-collection/index.md
+      - "Pengenalan Collection": kotlin-collection/01-pengenalan-collection.md
+      - "List": kotlin-collection/02-list.md
+      - "Set": kotlin-collection/03-set.md
+      - "Pair": kotlin-collection/04-pair.md
+      - "Map": kotlin-collection/05-map.md
+      - "Collection": kotlin-collection/06-collection.md
+      - "Iterable": kotlin-collection/07-iterable.md
+      - "Iterator": kotlin-collection/08-iterator.md
+      - "Konversi Collection": kotlin-collection/09-konversi-collection.md
+      - "Collection Operations": kotlin-collection/10-collection-operations.md
+      - "Mapping": kotlin-collection/11-mapping.md
+      - "Zipping": kotlin-collection/12-zipping.md
+      - "Association": kotlin-collection/13-association.md
+      - "Flattening": kotlin-collection/14-flattening.md
+      - "String Representation": kotlin-collection/15-string-representation.md
+      - "Filtering": kotlin-collection/16-filtering.md
+      - "Partitioning": kotlin-collection/17-partitioning.md
+      - "Testing": kotlin-collection/18-testing.md
+      - "Plus & Minus Operators": kotlin-collection/19-plus-minus.md
+      - "Grouping": kotlin-collection/20-grouping.md
+      - "Slicing": kotlin-collection/21-slicing.md
+      - "Take & Drop": kotlin-collection/22-take-drop.md
+      - "Chunked": kotlin-collection/23-chunked.md
+      - "Windowed": kotlin-collection/24-windowed.md
+      - "Retrieve by Position": kotlin-collection/25-retrieve-by-position.md
+      - "Retrieve by Condition": kotlin-collection/26-retrieve-by-condition.md
+      - "Retrieve by Random": kotlin-collection/27-retrieve-by-random.md
+      - "Checking Existence": kotlin-collection/28-checking-existence.md
+      - "Ordering": kotlin-collection/29-ordering.md
+      - "Custom Order": kotlin-collection/30-custom-order.md
+      - "Reverse Order": kotlin-collection/31-reverse-order.md
+      - "Random Order": kotlin-collection/32-random-order.md
+      - "Aggregate": kotlin-collection/33-aggregate.md
+      - "Fold & Reduce": kotlin-collection/34-fold-reduce.md
+      - "Grouping Interface": kotlin-collection/35-grouping-interface.md
+      - "List Specific Operations": kotlin-collection/36-list-operations.md
+      - "Set Specific Operations": kotlin-collection/37-set-operations.md
+      - "Map Specific Operations": kotlin-collection/38-map-operations.md
+      - "Sequence": kotlin-collection/39-sequence.md
+      - "Properties di Map": kotlin-collection/40-properties-di-map.md
+      - "Destructuring Declaration di Map": kotlin-collection/41-destructuring-di-map.md
+      - "Latihan": kotlin-collection/42-latihan.md
 
 # --- Plugins ----------------------------------------------------------------
 plugins:
