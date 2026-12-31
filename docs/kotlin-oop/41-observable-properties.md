@@ -12,7 +12,7 @@ class Account(val owner: String) {
 }
 
 fun main() {
-    val account = Account("Paijo Rebahan")
+    val account = Account("Paijo")
     account.status = "Rebahan"
     account.status = "Tidur"
 }
@@ -21,8 +21,8 @@ fun main() {
 Output:
 
 ```text
-Paijo Rebahan: status berubah dari Online ke Rebahan
-Paijo Rebahan: status berubah dari Rebahan ke Tidur
+Paijo: status berubah dari Online ke Rebahan
+Paijo: status berubah dari Rebahan ke Tidur
 ```
 
 | Parameter lambda | Isi |

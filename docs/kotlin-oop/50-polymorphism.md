@@ -16,13 +16,13 @@ class Programmer(name: String) : Employee(name) {
 }
 
 fun main() {
-    var employee: Employee = Employee("Paijo Rebahan")
+    var employee: Employee = Employee("Paijo")
     employee.work()
 
-    employee = Manager("Mbah Sinyal")
+    employee = Manager("Mbah Karyo")
     employee.work()
 
-    employee = Programmer("Cak Wifi")
+    employee = Programmer("Cak Karjo")
     employee.work()
 }
 ```
@@ -30,9 +30,9 @@ fun main() {
 Output:
 
 ```text
-Paijo Rebahan bekerja
-Mbah Sinyal membuat jadwal rapat
-Cak Wifi mencari titik koma yang hilang
+Paijo bekerja
+Mbah Karyo membuat jadwal rapat
+Cak Karjo mencari titik koma yang hilang
 ```
 
 Tipe variable-nya tetap `Employee`, tetapi hasilnya mengikuti object yang sedang disimpan.
@@ -74,7 +74,7 @@ fun checkout(amount: Int, payment: Payment) {
 fun main() {
     checkout(12_000, Cash())
     checkout(12_000, QrCode())
-    checkout(12_000, Debt("Asep Kopling"))
+    checkout(12_000, Debt("Asep"))
 }
 ```
 
@@ -83,7 +83,7 @@ Output:
 ```text
 Bayar: Tunai 12000, tidak ada kembalian
 Bayar: Scan QR 12000, menunggu sinyal
-Bayar: 12000 dicatat di buku utang Asep Kopling
+Bayar: 12000 dicatat di buku utang Asep
 ```
 
 `checkout()` hanya mengenal `Payment`. Cara bayar baru cukup dibuat sebagai class baru.
@@ -100,7 +100,7 @@ class Manager(name: String) : Employee(name) {
 }
 
 fun main() {
-    val employee: Employee = Manager("Mbah Sinyal")
+    val employee: Employee = Manager("Mbah Karyo")
 
     if (employee is Manager) {
         employee.holdMeeting()
@@ -111,7 +111,7 @@ fun main() {
 Output:
 
 ```text
-Mbah Sinyal memulai rapat
+Mbah Karyo memulai rapat
 ```
 
 ## Rangkuman Pilar OOP

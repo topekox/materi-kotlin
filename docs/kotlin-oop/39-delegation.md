@@ -21,14 +21,14 @@ class Receptionist(private val greeter: Greeter) : Greeter {
 }
 
 fun main() {
-    Receptionist(PoliteGreeter()).sayHello("Joko Sandal")
+    Receptionist(PoliteGreeter()).sayHello("Joko")
 }
 ```
 
 Output:
 
 ```text
-Selamat datang, Joko Sandal
+Selamat datang, Joko
 ```
 
 Setiap function harus diteruskan satu per satu. Jika ada 20 function, kodenya menjadi panjang.
@@ -52,16 +52,16 @@ class Receptionist(greeter: Greeter) : Greeter by greeter
 
 fun main() {
     val receptionist = Receptionist(PoliteGreeter())
-    receptionist.sayHello("Joko Sandal")
-    receptionist.sayGoodbye("Joko Sandal")
+    receptionist.sayHello("Joko")
+    receptionist.sayGoodbye("Joko")
 }
 ```
 
 Output:
 
 ```text
-Selamat datang, Joko Sandal
-Hati-hati di jalan, Joko Sandal
+Selamat datang, Joko
+Hati-hati di jalan, Joko
 ```
 
 ```mermaid
@@ -69,9 +69,9 @@ sequenceDiagram
     participant M as main
     participant R as Receptionist
     participant P as PoliteGreeter
-    M->>R: sayHello("Joko Sandal")
+    M->>R: sayHello("Joko")
     R->>P: diteruskan otomatis
-    P-->>M: Selamat datang, Joko Sandal
+    P-->>M: Selamat datang, Joko
 ```
 
 ## Mengganti Sebagian Function
@@ -95,16 +95,16 @@ class GrumpyReceptionist(greeter: Greeter) : Greeter by greeter {
 
 fun main() {
     val receptionist = GrumpyReceptionist(PoliteGreeter())
-    receptionist.sayHello("Joko Sandal")
-    receptionist.sayGoodbye("Joko Sandal")
+    receptionist.sayHello("Joko")
+    receptionist.sayGoodbye("Joko")
 }
 ```
 
 Output:
 
 ```text
-Hmm, Joko Sandal lagi
-Hati-hati di jalan, Joko Sandal
+Hmm, Joko lagi
+Hati-hati di jalan, Joko
 ```
 
 !!! info "Hanya untuk interface"

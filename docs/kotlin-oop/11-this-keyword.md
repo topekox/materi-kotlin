@@ -14,14 +14,14 @@ class Person(val name: String) {
 }
 
 fun main() {
-    Person("Asep Kopling").sayHello("Neng Cilok")
+    Person("Asep").sayHello("Neng Euis")
 }
 ```
 
 Output:
 
 ```text
-Halo Neng Cilok, saya Neng Cilok
+Halo Neng Euis, saya Neng Euis
 ```
 
 Kondisi ini disebut *shadowing*.
@@ -36,14 +36,14 @@ class Person(val name: String) {
 }
 
 fun main() {
-    Person("Asep Kopling").sayHello("Neng Cilok")
+    Person("Asep").sayHello("Neng Euis")
 }
 ```
 
 Output:
 
 ```text
-Halo Neng Cilok, saya Asep Kopling
+Halo Neng Euis, saya Asep
 ```
 
 `name` adalah parameter, sedangkan `this.name` adalah properties milik object.
@@ -63,7 +63,7 @@ class Order(val customer: String) {
 }
 
 fun main() {
-    val order = Order("Asep Kopling").add("Bakso").add("Es Teh")
+    val order = Order("Asep").add("Bakso").add("Es Teh")
     println("${order.customer}: ${order.items}")
 }
 ```
@@ -71,7 +71,7 @@ fun main() {
 Output:
 
 ```text
-Asep Kopling: [Bakso, Es Teh]
+Asep: [Bakso, Es Teh]
 ```
 
 Jika tidak ada nama yang bentrok, `this.` boleh tidak ditulis.

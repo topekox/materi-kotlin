@@ -24,21 +24,21 @@ class Manager(name: String) : Employee(name) {
 class OfficeBoy(name: String) : Employee(name)
 
 fun main() {
-    val manager = Manager("Mbah Sinyal")
-    manager.sayHello("Cak Wifi")
+    val manager = Manager("Mbah Karyo")
+    manager.sayHello("Cak Karjo")
     manager.holdMeeting()
 
-    val officeBoy = OfficeBoy("Cak Wifi")
-    officeBoy.sayHello("Mbah Sinyal")
+    val officeBoy = OfficeBoy("Cak Karjo")
+    officeBoy.sayHello("Mbah Karyo")
 }
 ```
 
 Output:
 
 ```text
-Halo Cak Wifi, saya Mbah Sinyal
-Mbah Sinyal memulai rapat yang seharusnya cukup lewat chat
-Halo Mbah Sinyal, saya Cak Wifi
+Halo Cak Karjo, saya Mbah Karyo
+Mbah Karyo memulai rapat yang seharusnya cukup lewat chat
+Halo Mbah Karyo, saya Cak Karjo
 ```
 
 `Manager` dan `OfficeBoy` tidak menulis `sayHello()`, tetapi tetap memilikinya karena mewarisinya dari `Employee`.

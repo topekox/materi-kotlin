@@ -12,8 +12,8 @@ object Kitchen {
     }
 }
 
-fun orderFromTable() = Kitchen.addOrder("Neng Cilok")
-fun orderFromApp() = Kitchen.addOrder("Cak Wifi")
+fun orderFromTable() = Kitchen.addOrder("Neng Euis")
+fun orderFromApp() = Kitchen.addOrder("Cak Karjo")
 
 fun main() {
     orderFromTable()
@@ -25,8 +25,8 @@ fun main() {
 Output:
 
 ```text
-Pesanan ke-1 untuk Neng Cilok
-Pesanan ke-2 untuk Cak Wifi
+Pesanan ke-1 untuk Neng Euis
+Pesanan ke-2 untuk Cak Karjo
 2
 ```
 

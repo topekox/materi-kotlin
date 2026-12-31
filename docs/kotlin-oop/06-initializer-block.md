@@ -74,10 +74,10 @@ class Person(paramName: String, paramAge: Int) {
 }
 
 fun main() {
-    println(Person("Joko Sandal", 27).name)
+    println(Person("Joko", 27).name)
 
     try {
-        Person("Tuti Galon", -5)
+        Person("Tuti", -5)
     } catch (e: IllegalArgumentException) {
         println(e.message)
     }
@@ -87,6 +87,6 @@ fun main() {
 Output:
 
 ```text
-Joko Sandal
-Umur Tuti Galon tidak boleh negatif
+Joko
+Umur Tuti tidak boleh negatif
 ```

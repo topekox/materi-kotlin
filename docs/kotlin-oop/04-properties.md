@@ -25,11 +25,11 @@ class Person {
 
 fun main() {
     val bambang = Person()
-    bambang.name = "Bambang Gorengan"
-    bambang.nickname = "Bamgor"
+    bambang.name = "Bambang"
+    bambang.nickname = "Bams"
 
     val siti = Person()
-    siti.name = "Siti Kerupuk"
+    siti.name = "Siti"
 
     println("${bambang.name} (${bambang.nickname})")
     println("${siti.name} (${siti.nickname})")
@@ -40,8 +40,8 @@ fun main() {
 Output:
 
 ```text
-Bambang Gorengan (Bamgor)
-Siti Kerupuk (null)
+Bambang (Bams)
+Siti (null)
 Manusia
 ```
 

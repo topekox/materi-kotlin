@@ -10,14 +10,14 @@ fun Student.sayHello(other: String) {
 }
 
 fun main() {
-    Student("Udin Cemilan", 15).sayHello("Tuti Galon")
+    Student("Udin", 15).sayHello("Tuti")
 }
 ```
 
 Output:
 
 ```text
-Halo Tuti Galon, saya Udin Cemilan, umur 15
+Halo Tuti, saya Udin, umur 15
 ```
 
 ## Tidak Bisa Mengakses Data Private
@@ -44,14 +44,14 @@ class Student(val name: String) {
 fun Student.greet() = println("Extension: saya $name")
 
 fun main() {
-    Student("Udin Cemilan").greet()
+    Student("Udin").greet()
 }
 ```
 
 Output:
 
 ```text
-Asli: saya Udin Cemilan
+Asli: saya Udin
 ```
 
 ## Nullable Extension Function
@@ -64,7 +64,7 @@ class Student(val name: String)
 fun Student?.nameOrDefault(): String = this?.name ?: "Siswa Gaib"
 
 fun main() {
-    val student1: Student? = Student("Udin Cemilan")
+    val student1: Student? = Student("Udin")
     val student2: Student? = null
 
     println(student1.nameOrDefault())
@@ -75,6 +75,6 @@ fun main() {
 Output:
 
 ```text
-Udin Cemilan
+Udin
 Siswa Gaib
 ```

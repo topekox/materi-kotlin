@@ -40,16 +40,16 @@ fun main() {
     val boss1 = Boss("Juragan Cendol")
     val boss2 = Boss("Ratu Diskon")
 
-    boss1.Employee("Paijo Rebahan").introduce()
-    boss2.Employee("Asep Kopling").introduce()
+    boss1.Employee("Paijo").introduce()
+    boss2.Employee("Asep").introduce()
 }
 ```
 
 Output:
 
 ```text
-Saya Paijo Rebahan, bos saya Juragan Cendol
-Saya Asep Kopling, bos saya Ratu Diskon
+Saya Paijo, bos saya Juragan Cendol
+Saya Asep, bos saya Ratu Diskon
 ```
 
 `name` milik `Employee` menutupi `name` milik `Boss`. Untuk mengakses milik outer class, tulis `this@Boss.name`.

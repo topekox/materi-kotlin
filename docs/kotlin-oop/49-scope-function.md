@@ -20,7 +20,7 @@ Mengubah object menjadi nilai lain, atau menjalankan kode hanya jika tidak `null
 class Student(val name: String, val age: Int)
 
 fun main() {
-    val student: Student? = Student("Udin Cemilan", 15)
+    val student: Student? = Student("Udin", 15)
 
     val text = student?.let {
         "${it.name} berumur ${it.age} tahun"
@@ -32,7 +32,7 @@ fun main() {
 Output:
 
 ```text
-Udin Cemilan berumur 15 tahun
+Udin berumur 15 tahun
 ```
 
 ## `run`
@@ -43,7 +43,7 @@ Sama seperti `let`, tetapi memakai `this` yang boleh tidak ditulis:
 class Student(val name: String, val age: Int)
 
 fun main() {
-    val text = Student("Udin Cemilan", 15).run {
+    val text = Student("Udin", 15).run {
         "$name berumur $age tahun"
     }
     println(text)
@@ -53,7 +53,7 @@ fun main() {
 Output:
 
 ```text
-Udin Cemilan berumur 15 tahun
+Udin berumur 15 tahun
 ```
 
 ## `with`
@@ -64,7 +64,7 @@ Sama seperti `run`, tetapi object-nya ditulis sebagai argument:
 class Student(val name: String, val age: Int)
 
 fun main() {
-    val student = Student("Udin Cemilan", 15)
+    val student = Student("Udin", 15)
 
     with(student) {
         println(name)
@@ -76,7 +76,7 @@ fun main() {
 Output:
 
 ```text
-Udin Cemilan
+Udin
 15
 ```
 
@@ -93,7 +93,7 @@ class Order {
 
 fun main() {
     val order = Order().apply {
-        customer = "Ujang Seblak"
+        customer = "Ujang"
         food = "Seblak Ceker"
         spicy = true
     }
@@ -104,7 +104,7 @@ fun main() {
 Output:
 
 ```text
-Ujang Seblak: Seblak Ceker, pedas=true
+Ujang: Seblak Ceker, pedas=true
 ```
 
 ## `also`

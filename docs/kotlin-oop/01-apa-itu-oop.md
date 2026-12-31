@@ -14,9 +14,9 @@ Object adalah hasil cetakan. Satu class dapat menghasilkan object sebanyak yang 
 
 ```mermaid
 flowchart LR
-    A["class Person (cetakan)"] --> B["Bambang Gorengan"]
-    A --> C["Siti Kerupuk"]
-    A --> D["Joko Sandal"]
+    A["class Person (cetakan)"] --> B["Bambang"]
+    A --> C["Siti"]
+    A --> D["Joko"]
 ```
 
 ## Isi Sebuah Object

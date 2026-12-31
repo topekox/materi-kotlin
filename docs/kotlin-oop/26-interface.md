@@ -53,14 +53,14 @@ interface Greeter {
 class Human(override val name: String) : Greeter
 
 fun main() {
-    Human("Neng Cilok").sayHello("Ujang Seblak")
+    Human("Neng Euis").sayHello("Ujang")
 }
 ```
 
 Output:
 
 ```text
-Halo Ujang Seblak, saya Neng Cilok
+Halo Ujang, saya Neng Euis
 ```
 
 ## Memakai Banyak Interface
@@ -86,7 +86,7 @@ class Human(override val name: String) : Singer, Cook {
 }
 
 fun main() {
-    val human = Human("Joko Sandal")
+    val human = Human("Joko")
     human.sayHello()
     human.sing()
     human.cook()
@@ -96,9 +96,9 @@ fun main() {
 Output:
 
 ```text
-Halo, saya Joko Sandal
-Joko Sandal bernyanyi fals
-Joko Sandal memasak air
+Halo, saya Joko
+Joko bernyanyi fals
+Joko memasak air
 ```
 
 ```mermaid

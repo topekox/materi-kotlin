@@ -11,7 +11,7 @@ fun sayHello(friend: Friend?) {
 }
 
 fun main() {
-    sayHello(Friend("Siti Kerupuk"))
+    sayHello(Friend("Siti"))
     sayHello(null)
 }
 ```
@@ -19,7 +19,7 @@ fun main() {
 Output:
 
 ```text
-Halo Siti Kerupuk
+Halo Siti
 Halo Teman Khayalan
 ```
 
@@ -37,18 +37,18 @@ fun printCity(person: Person) {
 }
 
 fun main() {
-    printCity(Person("Bambang Gorengan", Address(City("Bandung"))))
-    printCity(Person("Cak Wifi", Address(null)))
-    printCity(Person("Paijo Rebahan", null))
+    printCity(Person("Bambang", Address(City("Bandung"))))
+    printCity(Person("Cak Karjo", Address(null)))
+    printCity(Person("Paijo", null))
 }
 ```
 
 Output:
 
 ```text
-Bambang Gorengan: Bandung
-Cak Wifi: alamat tidak jelas
-Paijo Rebahan: alamat tidak jelas
+Bambang: Bandung
+Cak Karjo: alamat tidak jelas
+Paijo: alamat tidak jelas
 ```
 
 ## Keluar Lebih Awal
@@ -66,7 +66,7 @@ fun introduce(person: Person?) {
 }
 
 fun main() {
-    introduce(Person("Neng Cilok", 22))
+    introduce(Person("Neng Euis", 22))
     introduce(Person(null, 30))
     introduce(null)
 }
@@ -75,7 +75,7 @@ fun main() {
 Output:
 
 ```text
-Neng Cilok, umur 22
+Neng Euis, umur 22
 Tidak mau mengaku
 Tidak ada orang
 ```
@@ -107,12 +107,12 @@ fun printLength(person: Person) {
 }
 
 fun main() {
-    printLength(Person("Bamgor"))
+    printLength(Person("Bams"))
 }
 ```
 
 Output:
 
 ```text
-6
+4
 ```

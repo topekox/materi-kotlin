@@ -13,11 +13,11 @@ class Person(val firstName: String, val lastName: String) {
 }
 
 fun main() {
-    val bambang = Person("Bambang", "Gorengan")
-    val siti = Person("Siti", "Kerupuk")
+    val bambang = Person("Bambang", "Setiawan")
+    val siti = Person("Siti", "Rahayu")
 
-    bambang.sayHello("Joko Sandal")
-    siti.sayHello("Joko Sandal")
+    bambang.sayHello("Joko")
+    siti.sayHello("Joko")
     println(siti.getFullName())
 }
 ```
@@ -25,9 +25,9 @@ fun main() {
 Output:
 
 ```text
-Halo Joko Sandal, saya Bambang
-Halo Joko Sandal, saya Siti
-Siti Kerupuk
+Halo Joko, saya Bambang
+Halo Joko, saya Siti
+Siti Rahayu
 ```
 
 Function-nya sama, tetapi hasilnya berbeda karena data setiap object berbeda.
@@ -54,7 +54,7 @@ class Wallet(val owner: String) {
 }
 
 fun main() {
-    val wallet = Wallet("Paijo Rebahan")
+    val wallet = Wallet("Paijo")
     wallet.deposit(50_000)
     wallet.spend(20_000)
     wallet.spend(100_000)
@@ -64,9 +64,9 @@ fun main() {
 Output:
 
 ```text
-Paijo Rebahan menabung 50000, saldo 50000
-Paijo Rebahan belanja 20000, saldo 30000
-Paijo Rebahan gagal belanja, saldo hanya 30000
+Paijo menabung 50000, saldo 50000
+Paijo belanja 20000, saldo 30000
+Paijo gagal belanja, saldo hanya 30000
 ```
 
 Aturan "belanja tidak boleh melebihi saldo" berada di dalam `Wallet`, sehingga tidak perlu ditulis ulang di setiap tempat yang memakainya.

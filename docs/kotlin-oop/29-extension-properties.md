@@ -12,7 +12,7 @@ val String.wordCount: Int
     get() = split(" ").size
 
 fun main() {
-    println(Student("Udin Cemilan").upperName)
+    println(Student("Udin").upperName)
     println("Makan cilok sambil hujan-hujanan".wordCount)
 }
 ```
@@ -20,7 +20,7 @@ fun main() {
 Output:
 
 ```text
-UDIN CEMILAN
+UDIN
 4
 ```
 

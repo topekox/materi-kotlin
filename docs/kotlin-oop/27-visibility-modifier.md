@@ -30,7 +30,7 @@ class MathTeacher(name: String) : Teacher(name) {
 }
 
 fun main() {
-    val teacher = MathTeacher("Bu Penggaris")
+    val teacher = MathTeacher("Bu Ratna")
     teacher.teach()
     teacher.confess()
 }
@@ -39,9 +39,9 @@ fun main() {
 Output:
 
 ```text
-Bu Penggaris menyiapkan soal kejutan
-Bu Penggaris mengajar matematika
-Bu Penggaris belum koreksi ujian
+Bu Ratna menyiapkan soal kejutan
+Bu Ratna mengajar matematika
+Bu Ratna belum koreksi ujian
 ```
 
 - `prepare()` bisa dipanggil di `MathTeacher` karena `protected`, tetapi tidak dari `main()`.
@@ -54,7 +54,7 @@ open class Teacher(val name: String) {
 }
 
 fun main() {
-    val teacher = Teacher("Bu Penggaris")
+    val teacher = Teacher("Bu Ratna")
     println(teacher.secret) // error: private
     teacher.prepare()       // error: protected
 }

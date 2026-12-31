@@ -28,7 +28,7 @@ Materi: constructor, function, visibility modifier.
     }
 
     fun main() {
-        val bank = PiggyBank("Siti Kerupuk")
+        val bank = PiggyBank("Siti")
         bank.save(5_000)
         bank.save(10_000)
 
@@ -40,7 +40,7 @@ Materi: constructor, function, visibility modifier.
     Output:
 
     ```text
-    Siti Kerupuk mendapat 15000
+    Siti mendapat 15000
     Sisa 0
     ```
 
@@ -138,7 +138,7 @@ Materi: sealed class, `when`, smart cast.
 
     fun main() {
         println(describe(Ride.Searching))
-        println(describe(Ride.OnTheWay("Asep Kopling", 5)))
+        println(describe(Ride.OnTheWay("Asep", 5)))
         println(describe(Ride.Cancelled("rantai putus")))
     }
     ```
@@ -147,7 +147,7 @@ Materi: sealed class, `when`, smart cast.
 
     ```text
     Mencari pengemudi
-    Asep Kopling tiba dalam 5 menit
+    Asep tiba dalam 5 menit
     Dibatalkan: rantai putus
     ```
 

@@ -20,20 +20,20 @@ class Person(val name: String) {
 }
 
 fun main() {
-    val ujang = Person("Ujang Seblak")
+    val ujang = Person("Ujang")
 
     ujang.sayHello()
-    ujang.sayHello("Tuti Galon")
-    ujang.sayHello("Tuti Galon", 3)
+    ujang.sayHello("Tuti")
+    ujang.sayHello("Tuti", 3)
 }
 ```
 
 Output:
 
 ```text
-Halo, saya Ujang Seblak
-Halo Tuti Galon, saya Ujang Seblak
-Halo Halo Halo Tuti Galon!
+Halo, saya Ujang
+Halo Tuti, saya Ujang
+Halo Halo Halo Tuti!
 ```
 
 Kotlin memilih function berdasarkan argument yang diberikan.

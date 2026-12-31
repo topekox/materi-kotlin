@@ -147,6 +147,24 @@ nav:
       - Scope Function: kotlin-oop/49-scope-function.md
       - Polymorphism: kotlin-oop/50-polymorphism.md
       - Latihan: kotlin-oop/51-latihan.md
+  - Kotlin Generic:
+      - kotlin-generic/index.md
+      - Pengenalan Generic: kotlin-generic/01-pengenalan-generic.md
+      - Generic Class: kotlin-generic/02-generic-class.md
+      - Generic Function: kotlin-generic/03-generic-function.md
+      - Invariant: kotlin-generic/04-invariant.md
+      - Covariant: kotlin-generic/05-covariant.md
+      - Contravariant: kotlin-generic/06-contravariant.md
+      - Generic Constraint: kotlin-generic/07-generic-constraint.md
+      - Type Projection: kotlin-generic/08-type-projection.md
+      - Star Projection: kotlin-generic/09-star-projection.md
+      - Type Erasure: kotlin-generic/10-type-erasure.md
+      - Comparable Interface: kotlin-generic/11-comparable.md
+      - ReadOnlyProperty Interface: kotlin-generic/12-readonlyproperty.md
+      - ReadWriteProperty Interface: kotlin-generic/13-readwriteproperty.md
+      - ObservableProperty Class: kotlin-generic/14-observableproperty.md
+      - Generic Extension Function: kotlin-generic/15-generic-extension-function.md
+      - Latihan: kotlin-generic/16-latihan.md
 
 # --- Plugins ----------------------------------------------------------------
 plugins:

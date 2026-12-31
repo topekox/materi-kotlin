@@ -36,7 +36,7 @@ Pilihan `@Retention`:
 @Target(AnnotationTarget.CLASS)
 annotation class Author(val name: String, val version: Int = 1)
 
-@Author(name = "Mbah Sinyal", version = 2)
+@Author(name = "Mbah Karyo", version = 2)
 class Application(val name: String) {
     fun info(): String = "Aplikasi $name"
 }

@@ -10,7 +10,7 @@ Gunakan `::class` pada nama class atau pada object:
 class Person(val name: String)
 
 fun main() {
-    val person = Person("Tuti Galon")
+    val person = Person("Tuti")
 
     println(Person::class.simpleName)
     println(person::class == Person::class)

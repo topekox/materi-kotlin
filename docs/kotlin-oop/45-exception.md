@@ -28,7 +28,7 @@ fun sayHello(name: String) {
 
 fun main() {
     try {
-        sayHello("Ujang Seblak")
+        sayHello("Ujang")
         sayHello("")
         println("Baris ini tidak dijalankan")
     } catch (e: ValidationException) {
@@ -42,7 +42,7 @@ fun main() {
 Output:
 
 ```text
-Halo Ujang Seblak
+Halo Ujang
 Validasi gagal: Nama masih kosong
 Selesai
 ```

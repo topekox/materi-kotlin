@@ -18,18 +18,18 @@ class Manager(name: String) : Employee(name) {
 class Intern(name: String) : Employee(name)
 
 fun main() {
-    Employee("Paijo Rebahan").sayHello("Tuti Galon")
-    Manager("Mbah Sinyal").sayHello("Tuti Galon")
-    Intern("Udin Cemilan").sayHello("Tuti Galon")
+    Employee("Paijo").sayHello("Tuti")
+    Manager("Mbah Karyo").sayHello("Tuti")
+    Intern("Udin").sayHello("Tuti")
 }
 ```
 
 Output:
 
 ```text
-Halo Tuti Galon, saya Paijo Rebahan
-Halo Tuti Galon, saya Manager Mbah Sinyal
-Halo Tuti Galon, saya Udin Cemilan
+Halo Tuti, saya Paijo
+Halo Tuti, saya Manager Mbah Karyo
+Halo Tuti, saya Udin
 ```
 
 `Intern` tidak melakukan override, sehingga memakai function milik `Employee`.

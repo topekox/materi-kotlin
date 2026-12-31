@@ -14,7 +14,11 @@ Materi belajar pemrograman **Kotlin** dalam bahasa Indonesia.
 
 - :material-cube-outline: **[Kotlin OOP](kotlin-oop/index.md)**
 
-    Class, object, pewarisan, interface, data class, dan latihan dalam 51 sub bab.
+    Class, object, pewarisan, interface, data class, dan latihan dalam 52 sub bab.
+
+- :material-code-tags: **[Kotlin Generic](kotlin-generic/index.md)**
+
+    Generic class dan function, variance, type erasure, delegate, dan latihan dalam 16 sub bab.
 
 </div>
 
@@ -27,6 +31,6 @@ dipakai untuk aplikasi Android dan juga untuk aplikasi server.
 ## Cara belajar
 
 1. Siapkan JDK dan Kotlin lewat halaman [Persiapan](persiapan/index.md).
-2. Ikuti sub bab [Kotlin Dasar](kotlin-dasar/index.md) sesuai urutan, lalu lanjutkan ke [Kotlin OOP](kotlin-oop/index.md).
+2. Ikuti sub bab [Kotlin Dasar](kotlin-dasar/index.md) sesuai urutan, lalu lanjutkan ke [Kotlin OOP](kotlin-oop/index.md) dan [Kotlin Generic](kotlin-generic/index.md).
 3. Ketik sendiri kodenya, lalu jalankan.
 4. Cocokkan hasilnya dengan keluaran yang diharapkan.

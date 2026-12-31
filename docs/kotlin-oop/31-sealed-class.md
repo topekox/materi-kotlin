@@ -42,8 +42,8 @@ sealed class Operation
 class Plus : Operation()
 class Minus : Operation()
 
-fun calculate(a: Int, b: Int, operation: Operation): Int = when (operation) {
-    is Plus -> a + b // error: Minus belum ditangani
+fun calculate(a: Int, b: Int, operation: Operation): Int = when (operation) { // error: Minus belum ditangani
+    is Plus -> a + b
 }
 ```
 

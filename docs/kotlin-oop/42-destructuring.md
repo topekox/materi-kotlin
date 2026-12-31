@@ -74,7 +74,7 @@ min=10, max=100
 data class Student(val name: String, val age: Int, val score: Int)
 
 fun main() {
-    val (name, _, score) = Student("Udin Cemilan", 15, 88)
+    val (name, _, score) = Student("Udin", 15, 88)
     println("$name: $score")
 }
 ```
@@ -82,7 +82,7 @@ fun main() {
 Output:
 
 ```text
-Udin Cemilan: 88
+Udin: 88
 ```
 
 ## Pada Lambda dan Perulangan

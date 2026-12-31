@@ -10,7 +10,7 @@ open class Customer(val name: String, val type: String, val balance: Long)
 class PremiumCustomer(name: String, balance: Long) : Customer(name, "Premium", balance)
 
 fun main() {
-    val customer = PremiumCustomer("Tuti Galon", 5_000_000)
+    val customer = PremiumCustomer("Tuti", 5_000_000)
     println("${customer.name}, ${customer.type}, ${customer.balance}")
 }
 ```
@@ -18,7 +18,7 @@ fun main() {
 Output:
 
 ```text
-Tuti Galon, Premium, 5000000
+Tuti, Premium, 5000000
 ```
 
 ## Melalui `super(...)`
@@ -65,13 +65,13 @@ class PremiumCustomer(name: String) : Customer(name) {
 }
 
 fun main() {
-    PremiumCustomer("Tuti Galon")
+    PremiumCustomer("Tuti")
 }
 ```
 
 Output:
 
 ```text
-1. Customer Tuti Galon dibuat
-2. PremiumCustomer Tuti Galon dibuat
+1. Customer Tuti dibuat
+2. PremiumCustomer Tuti dibuat
 ```

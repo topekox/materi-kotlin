@@ -10,11 +10,11 @@ fun average(scores: Score, name: String): Double =
 
 fun main() {
     val scores: Score = mapOf(
-        "Udin Cemilan" to listOf(70, 80),
-        "Siti Kerupuk" to listOf(90, 95)
+        "Udin" to listOf(70, 80),
+        "Siti" to listOf(90, 95)
     )
 
-    println(average(scores, "Siti Kerupuk"))
+    println(average(scores, "Siti"))
 }
 ```
 
@@ -36,16 +36,16 @@ fun greet(name: String, greeting: Greeting) {
 }
 
 fun main() {
-    greet("Mbah Sinyal") { "Sugeng enjing $it" }
-    greet("Asep Kopling") { "Wilujeng enjing $it" }
+    greet("Mbah Karyo") { "Sugeng enjing $it" }
+    greet("Asep") { "Wilujeng enjing $it" }
 }
 ```
 
 Output:
 
 ```text
-Sugeng enjing Mbah Sinyal
-Wilujeng enjing Asep Kopling
+Sugeng enjing Mbah Karyo
+Wilujeng enjing Asep
 ```
 
 ## Mengatasi Nama yang Sama

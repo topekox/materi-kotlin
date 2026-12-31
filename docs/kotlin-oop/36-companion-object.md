@@ -45,8 +45,8 @@ class Customer private constructor(val name: String, val code: String) {
 }
 
 fun main() {
-    val customer1 = Customer.register("Tuti Galon")
-    val customer2 = Customer.register("Ujang Seblak")
+    val customer1 = Customer.register("Tuti")
+    val customer2 = Customer.register("Ujang")
 
     println("${customer1.code} ${customer1.name}")
     println("${customer2.code} ${customer2.name}")
@@ -56,8 +56,8 @@ fun main() {
 Output:
 
 ```text
-CUST-1 Tuti Galon
-CUST-2 Ujang Seblak
+CUST-1 Tuti
+CUST-2 Ujang
 ```
 
 Companion object bisa memanggil constructor `private` karena berada di dalam class yang sama. `counter` dimiliki bersama, bukan oleh setiap object `Customer`.
