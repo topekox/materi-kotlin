@@ -2,194 +2,402 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
          <loc>https://topekox.my.id/materi-kotlin/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://topekox.my.id/materi-kotlin/kotlin-dasar/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://topekox.my.id/materi-kotlin/kotlin-dasar/01-pengenalan-kotlin/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://topekox.my.id/materi-kotlin/kotlin-dasar/02-program-pertama/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://topekox.my.id/materi-kotlin/kotlin-dasar/03-tipe-data-number/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://topekox.my.id/materi-kotlin/kotlin-dasar/04-tipe-data-char/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://topekox.my.id/materi-kotlin/kotlin-dasar/05-tipe-data-boolean/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://topekox.my.id/materi-kotlin/kotlin-dasar/06-tipe-data-string/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://topekox.my.id/materi-kotlin/kotlin-dasar/07-variable/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://topekox.my.id/materi-kotlin/kotlin-dasar/08-array/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://topekox.my.id/materi-kotlin/kotlin-dasar/09-tipe-data-range/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://topekox.my.id/materi-kotlin/kotlin-dasar/10-operasi-aritmatika/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://topekox.my.id/materi-kotlin/kotlin-dasar/11-operasi-perbandingan/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://topekox.my.id/materi-kotlin/kotlin-dasar/12-operasi-logika/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://topekox.my.id/materi-kotlin/kotlin-dasar/13-if/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://topekox.my.id/materi-kotlin/kotlin-dasar/14-when/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://topekox.my.id/materi-kotlin/kotlin-dasar/15-for-loops/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://topekox.my.id/materi-kotlin/kotlin-dasar/16-while-loops/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://topekox.my.id/materi-kotlin/kotlin-dasar/17-do-while-loops/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://topekox.my.id/materi-kotlin/kotlin-dasar/18-break-continue/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://topekox.my.id/materi-kotlin/kotlin-dasar/19-function/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://topekox.my.id/materi-kotlin/kotlin-dasar/20-function-parameter/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://topekox.my.id/materi-kotlin/kotlin-dasar/21-function-default-parameter/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://topekox.my.id/materi-kotlin/kotlin-dasar/22-function-named-argument/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://topekox.my.id/materi-kotlin/kotlin-dasar/23-unit-return-function/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://topekox.my.id/materi-kotlin/kotlin-dasar/24-function-return-type/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://topekox.my.id/materi-kotlin/kotlin-dasar/25-function-single-expression/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://topekox.my.id/materi-kotlin/kotlin-dasar/26-function-varargs-parameter/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://topekox.my.id/materi-kotlin/kotlin-dasar/27-extension-function/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://topekox.my.id/materi-kotlin/kotlin-dasar/28-infix-notation/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://topekox.my.id/materi-kotlin/kotlin-dasar/29-function-scope/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://topekox.my.id/materi-kotlin/kotlin-dasar/30-return-if-when/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://topekox.my.id/materi-kotlin/kotlin-dasar/31-recursive-function/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://topekox.my.id/materi-kotlin/kotlin-dasar/32-tail-recursive-function/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://topekox.my.id/materi-kotlin/kotlin-dasar/33-lambda-expression/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://topekox.my.id/materi-kotlin/kotlin-dasar/34-higher-order-functions/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://topekox.my.id/materi-kotlin/kotlin-dasar/35-anonymous-functions/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://topekox.my.id/materi-kotlin/kotlin-dasar/36-closure/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://topekox.my.id/materi-kotlin/kotlin-dasar/37-inline-function/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://topekox.my.id/materi-kotlin/kotlin-dasar/38-label/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://topekox.my.id/materi-kotlin/kotlin-dasar/39-package-import/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://topekox.my.id/materi-kotlin/kotlin-dasar/40-main-parameter/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://topekox.my.id/materi-kotlin/kotlin-dasar/41-input-keyboard/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://topekox.my.id/materi-kotlin/kotlin-dasar/42-null-safety/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://topekox.my.id/materi-kotlin/kotlin-dasar/43-collection/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://topekox.my.id/materi-kotlin/kotlin-dasar/44-exception/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://topekox.my.id/materi-kotlin/kotlin-dasar/45-latihan/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
+    </url>
+    <url>
+         <loc>https://topekox.my.id/materi-kotlin/kotlin-oop/</loc>
+         <lastmod>2026-12-31</lastmod>
+    </url>
+    <url>
+         <loc>https://topekox.my.id/materi-kotlin/kotlin-oop/01-apa-itu-oop/</loc>
+         <lastmod>2026-12-31</lastmod>
+    </url>
+    <url>
+         <loc>https://topekox.my.id/materi-kotlin/kotlin-oop/02-class/</loc>
+         <lastmod>2026-12-31</lastmod>
+    </url>
+    <url>
+         <loc>https://topekox.my.id/materi-kotlin/kotlin-oop/03-object/</loc>
+         <lastmod>2026-12-31</lastmod>
+    </url>
+    <url>
+         <loc>https://topekox.my.id/materi-kotlin/kotlin-oop/04-properties/</loc>
+         <lastmod>2026-12-31</lastmod>
+    </url>
+    <url>
+         <loc>https://topekox.my.id/materi-kotlin/kotlin-oop/05-constructor/</loc>
+         <lastmod>2026-12-31</lastmod>
+    </url>
+    <url>
+         <loc>https://topekox.my.id/materi-kotlin/kotlin-oop/06-initializer-block/</loc>
+         <lastmod>2026-12-31</lastmod>
+    </url>
+    <url>
+         <loc>https://topekox.my.id/materi-kotlin/kotlin-oop/07-secondary-constructor/</loc>
+         <lastmod>2026-12-31</lastmod>
+    </url>
+    <url>
+         <loc>https://topekox.my.id/materi-kotlin/kotlin-oop/08-properties-di-constructor/</loc>
+         <lastmod>2026-12-31</lastmod>
+    </url>
+    <url>
+         <loc>https://topekox.my.id/materi-kotlin/kotlin-oop/09-function/</loc>
+         <lastmod>2026-12-31</lastmod>
+    </url>
+    <url>
+         <loc>https://topekox.my.id/materi-kotlin/kotlin-oop/10-function-overloading/</loc>
+         <lastmod>2026-12-31</lastmod>
+    </url>
+    <url>
+         <loc>https://topekox.my.id/materi-kotlin/kotlin-oop/11-this-keyword/</loc>
+         <lastmod>2026-12-31</lastmod>
+    </url>
+    <url>
+         <loc>https://topekox.my.id/materi-kotlin/kotlin-oop/12-inheritance/</loc>
+         <lastmod>2026-12-31</lastmod>
+    </url>
+    <url>
+         <loc>https://topekox.my.id/materi-kotlin/kotlin-oop/13-function-overriding/</loc>
+         <lastmod>2026-12-31</lastmod>
+    </url>
+    <url>
+         <loc>https://topekox.my.id/materi-kotlin/kotlin-oop/14-properties-overriding/</loc>
+         <lastmod>2026-12-31</lastmod>
+    </url>
+    <url>
+         <loc>https://topekox.my.id/materi-kotlin/kotlin-oop/15-super-keyword/</loc>
+         <lastmod>2026-12-31</lastmod>
+    </url>
+    <url>
+         <loc>https://topekox.my.id/materi-kotlin/kotlin-oop/16-super-constructor/</loc>
+         <lastmod>2026-12-31</lastmod>
+    </url>
+    <url>
+         <loc>https://topekox.my.id/materi-kotlin/kotlin-oop/17-any-class/</loc>
+         <lastmod>2026-12-31</lastmod>
+    </url>
+    <url>
+         <loc>https://topekox.my.id/materi-kotlin/kotlin-oop/18-type-check-casts/</loc>
+         <lastmod>2026-12-31</lastmod>
+    </url>
+    <url>
+         <loc>https://topekox.my.id/materi-kotlin/kotlin-oop/19-tostring/</loc>
+         <lastmod>2026-12-31</lastmod>
+    </url>
+    <url>
+         <loc>https://topekox.my.id/materi-kotlin/kotlin-oop/20-equals/</loc>
+         <lastmod>2026-12-31</lastmod>
+    </url>
+    <url>
+         <loc>https://topekox.my.id/materi-kotlin/kotlin-oop/21-hashcode/</loc>
+         <lastmod>2026-12-31</lastmod>
+    </url>
+    <url>
+         <loc>https://topekox.my.id/materi-kotlin/kotlin-oop/22-abstract-class/</loc>
+         <lastmod>2026-12-31</lastmod>
+    </url>
+    <url>
+         <loc>https://topekox.my.id/materi-kotlin/kotlin-oop/23-abstract-member/</loc>
+         <lastmod>2026-12-31</lastmod>
+    </url>
+    <url>
+         <loc>https://topekox.my.id/materi-kotlin/kotlin-oop/24-getter-setter/</loc>
+         <lastmod>2026-12-31</lastmod>
+    </url>
+    <url>
+         <loc>https://topekox.my.id/materi-kotlin/kotlin-oop/25-lateinit/</loc>
+         <lastmod>2026-12-31</lastmod>
+    </url>
+    <url>
+         <loc>https://topekox.my.id/materi-kotlin/kotlin-oop/26-interface/</loc>
+         <lastmod>2026-12-31</lastmod>
+    </url>
+    <url>
+         <loc>https://topekox.my.id/materi-kotlin/kotlin-oop/27-visibility-modifier/</loc>
+         <lastmod>2026-12-31</lastmod>
+    </url>
+    <url>
+         <loc>https://topekox.my.id/materi-kotlin/kotlin-oop/28-extension-function/</loc>
+         <lastmod>2026-12-31</lastmod>
+    </url>
+    <url>
+         <loc>https://topekox.my.id/materi-kotlin/kotlin-oop/29-extension-properties/</loc>
+         <lastmod>2026-12-31</lastmod>
+    </url>
+    <url>
+         <loc>https://topekox.my.id/materi-kotlin/kotlin-oop/30-data-class/</loc>
+         <lastmod>2026-12-31</lastmod>
+    </url>
+    <url>
+         <loc>https://topekox.my.id/materi-kotlin/kotlin-oop/31-sealed-class/</loc>
+         <lastmod>2026-12-31</lastmod>
+    </url>
+    <url>
+         <loc>https://topekox.my.id/materi-kotlin/kotlin-oop/32-inner-class/</loc>
+         <lastmod>2026-12-31</lastmod>
+    </url>
+    <url>
+         <loc>https://topekox.my.id/materi-kotlin/kotlin-oop/33-anonymous-class/</loc>
+         <lastmod>2026-12-31</lastmod>
+    </url>
+    <url>
+         <loc>https://topekox.my.id/materi-kotlin/kotlin-oop/34-enum-class/</loc>
+         <lastmod>2026-12-31</lastmod>
+    </url>
+    <url>
+         <loc>https://topekox.my.id/materi-kotlin/kotlin-oop/35-singleton-object/</loc>
+         <lastmod>2026-12-31</lastmod>
+    </url>
+    <url>
+         <loc>https://topekox.my.id/materi-kotlin/kotlin-oop/36-companion-object/</loc>
+         <lastmod>2026-12-31</lastmod>
+    </url>
+    <url>
+         <loc>https://topekox.my.id/materi-kotlin/kotlin-oop/37-type-alias/</loc>
+         <lastmod>2026-12-31</lastmod>
+    </url>
+    <url>
+         <loc>https://topekox.my.id/materi-kotlin/kotlin-oop/38-inline-class/</loc>
+         <lastmod>2026-12-31</lastmod>
+    </url>
+    <url>
+         <loc>https://topekox.my.id/materi-kotlin/kotlin-oop/39-delegation/</loc>
+         <lastmod>2026-12-31</lastmod>
+    </url>
+    <url>
+         <loc>https://topekox.my.id/materi-kotlin/kotlin-oop/40-lazy-properties/</loc>
+         <lastmod>2026-12-31</lastmod>
+    </url>
+    <url>
+         <loc>https://topekox.my.id/materi-kotlin/kotlin-oop/41-observable-properties/</loc>
+         <lastmod>2026-12-31</lastmod>
+    </url>
+    <url>
+         <loc>https://topekox.my.id/materi-kotlin/kotlin-oop/42-destructuring/</loc>
+         <lastmod>2026-12-31</lastmod>
+    </url>
+    <url>
+         <loc>https://topekox.my.id/materi-kotlin/kotlin-oop/43-operator-overloading/</loc>
+         <lastmod>2026-12-31</lastmod>
+    </url>
+    <url>
+         <loc>https://topekox.my.id/materi-kotlin/kotlin-oop/44-null-safety/</loc>
+         <lastmod>2026-12-31</lastmod>
+    </url>
+    <url>
+         <loc>https://topekox.my.id/materi-kotlin/kotlin-oop/45-exception/</loc>
+         <lastmod>2026-12-31</lastmod>
+    </url>
+    <url>
+         <loc>https://topekox.my.id/materi-kotlin/kotlin-oop/46-annotation/</loc>
+         <lastmod>2026-12-31</lastmod>
+    </url>
+    <url>
+         <loc>https://topekox.my.id/materi-kotlin/kotlin-oop/47-annotation-target/</loc>
+         <lastmod>2026-12-31</lastmod>
+    </url>
+    <url>
+         <loc>https://topekox.my.id/materi-kotlin/kotlin-oop/48-reflection/</loc>
+         <lastmod>2026-12-31</lastmod>
+    </url>
+    <url>
+         <loc>https://topekox.my.id/materi-kotlin/kotlin-oop/49-scope-function/</loc>
+         <lastmod>2026-12-31</lastmod>
+    </url>
+    <url>
+         <loc>https://topekox.my.id/materi-kotlin/kotlin-oop/50-polymorphism/</loc>
+         <lastmod>2026-12-31</lastmod>
+    </url>
+    <url>
+         <loc>https://topekox.my.id/materi-kotlin/kotlin-oop/51-latihan/</loc>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://topekox.my.id/materi-kotlin/persiapan/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
 </urlset>
